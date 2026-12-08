@@ -1,0 +1,1 @@
+const http=require('http');const fs=require('fs');http.createServer((req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');fs.createReadStream(__dirname+'/index.html').on('error',()=>res.end('قيد التجهيز')).pipe(res)}).listen(process.env.PORT||3000);
