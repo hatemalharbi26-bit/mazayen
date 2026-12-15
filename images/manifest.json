@@ -336,6 +336,19 @@
       "description": "Two remaining offers; other listings expired",
       "status": "pending",
       "path": "images/2026-12-15/9841d049cbd8b149752e0f4edaf503fe5a4a0fd0bb8cf80a8233f1fc3fd3996e.jpeg"
+    },
+    {
+      "sha256": "ec1b5f804a81342dd1e415aa6233b9fd6109d32140540494f35575623b1c46cb",
+      "original_name": "IMG_0553.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "cars-return-0553-dec15"
+      ],
+      "description": "Both cars returned, confirmed inventory and cash",
+      "status": "pending",
+      "path": "images/2026-12-15/ec1b5f804a81342dd1e415aa6233b9fd6109d32140540494f35575623b1c46cb.jpeg"
     }
   ],
   "verification": {
