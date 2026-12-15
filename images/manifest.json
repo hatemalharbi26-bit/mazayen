@@ -55,6 +55,17 @@
       ],
       "description": "تأسيس القبيلة وانتهاء عرضين وعودة الخردة",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0525.jpeg",
+      "sha256": "7e9d5b16dce39c089238fde0a1c4b171288ab0e44c9f7597acb0b5dc52001156",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "scrap-inventory-dec15-0525"
+      ],
+      "description": "جرد حمولة الخردة",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
