@@ -219,6 +219,18 @@
       ],
       "description": "سوق فحول الصفر وتأكيد الرصيد",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0540.png",
+      "sha256": "304757e109bf4ccecd9fbff5185dea69c9dd27dc68e9fa7152ec5560a66bf362",
+      "mime_type": "image/png",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "white-market-2303-dec15"
+      ],
+      "description": "فرصة تجارة ذكر وضح2303",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
