@@ -551,6 +551,32 @@
       "description": "Second stock portfolio update",
       "status": "pending",
       "path": "images/2026-12-15/8de19e4b2e495b7a9a054f8aa8315c5ef98da766561f8003536962b944984701.jpeg"
+    },
+    {
+      "sha256": "76527cc22639b6dcd979fc7bb64c75b2983c9b05188c6af4ab366547b67579ee",
+      "original_name": "IMG_0572.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "stock-third-update-0571-0572-dec15"
+      ],
+      "description": "Third stock portfolio update",
+      "status": "pending",
+      "path": "images/2026-12-15/76527cc22639b6dcd979fc7bb64c75b2983c9b05188c6af4ab366547b67579ee.jpeg"
+    },
+    {
+      "sha256": "c4757edd204720732d3b9b294f2df739c38e1decf1ed2dc83629cca42823ba39",
+      "original_name": "IMG_0571.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "stock-third-update-0571-0572-dec15"
+      ],
+      "description": "Third stock portfolio update",
+      "status": "pending",
+      "path": "images/2026-12-15/c4757edd204720732d3b9b294f2df739c38e1decf1ed2dc83629cca42823ba39.jpeg"
     }
   ],
   "verification": {
