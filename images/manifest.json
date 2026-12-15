@@ -349,6 +349,32 @@
       "description": "Both cars returned, confirmed inventory and cash",
       "status": "pending",
       "path": "images/2026-12-15/ec1b5f804a81342dd1e415aa6233b9fd6109d32140540494f35575623b1c46cb.jpeg"
+    },
+    {
+      "sha256": "b72f6b75e7142369d270f154ce8f51e6c22068716875e1a68b3bf3383ccc2cc3",
+      "original_name": "IMG_0557.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "stock-first-update-0556-0557-dec15"
+      ],
+      "description": "First confirmed stock portfolio update",
+      "status": "pending",
+      "path": "images/2026-12-15/b72f6b75e7142369d270f154ce8f51e6c22068716875e1a68b3bf3383ccc2cc3.jpeg"
+    },
+    {
+      "sha256": "4f9b4ca5a767ef8136012606c8b7dd181242e1af6a403722449997ea95431f17",
+      "original_name": "IMG_0556.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "stock-first-update-0556-0557-dec15"
+      ],
+      "description": "First confirmed stock portfolio update",
+      "status": "pending",
+      "path": "images/2026-12-15/4f9b4ca5a767ef8136012606c8b7dd181242e1af6a403722449997ea95431f17.jpeg"
     }
   ],
   "verification": {
