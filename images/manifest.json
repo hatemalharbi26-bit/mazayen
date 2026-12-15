@@ -323,6 +323,19 @@
       ],
       "description": "مقارنة سوق الأسهم وتحديث الرصيد",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "sha256": "9841d049cbd8b149752e0f4edaf503fe5a4a0fd0bb8cf80a8233f1fc3fd3996e",
+      "original_name": "IMG_0550.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "listings-expired-0550-dec15"
+      ],
+      "description": "Two remaining offers; other listings expired",
+      "status": "pending",
+      "path": "images/2026-12-15/9841d049cbd8b149752e0f4edaf503fe5a4a0fd0bb8cf80a8233f1fc3fd3996e.jpeg"
     }
   ],
   "verification": {
