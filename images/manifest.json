@@ -375,6 +375,19 @@
       "description": "First confirmed stock portfolio update",
       "status": "pending",
       "path": "images/2026-12-15/4f9b4ca5a767ef8136012606c8b7dd181242e1af6a403722449997ea95431f17.jpeg"
+    },
+    {
+      "sha256": "9bcda7d4a752e9157685d7b7eba62b5b1e6dcade4a199141935450e75df128b5",
+      "original_name": "IMG_0558.png",
+      "mime_type": "image/png",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "okaz-offers-0558-dec15"
+      ],
+      "description": "Okaz iron and plastic offers",
+      "status": "pending",
+      "path": "images/2026-12-15/9bcda7d4a752e9157685d7b7eba62b5b1e6dcade4a199141935450e75df128b5.png"
     }
   ],
   "verification": {
