@@ -290,6 +290,39 @@
       ],
       "description": "قواعد سوق الأسهم",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0548.jpeg",
+      "sha256": "89a359c8fb8341c17d7f43bddc9490b37b4078f138ffa25a65d4cf5c0ed32db4",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "event_ids": [
+        "stock-full-market-0546-0548-dec15"
+      ],
+      "description": "مقارنة سوق الأسهم وتحديث الرصيد",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0546.jpeg",
+      "sha256": "eca1da6e6d716837494eb812c5eda662d203aca52719f39157fcb7c700546722",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "event_ids": [
+        "stock-full-market-0546-0548-dec15"
+      ],
+      "description": "مقارنة سوق الأسهم وتحديث الرصيد",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0547.jpeg",
+      "sha256": "1bd9ce6610b3af88fbc2acfa28c445c764220e12ce1ab912f6e0c9970874f853",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "event_ids": [
+        "stock-full-market-0546-0548-dec15"
+      ],
+      "description": "مقارنة سوق الأسهم وتحديث الرصيد",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
