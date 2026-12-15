@@ -136,6 +136,28 @@
       ],
       "description": "جرد ومراجعة مرشحي البيع",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0534.png",
+      "sha256": "216592d776982152413c3e03b5c209e3355221bccac58e9c47c42326e8f4eed7",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "daham-sale-0533-0534-dec15"
+      ],
+      "description": "عروض السوق وبيع دحام الوضح",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0533.png",
+      "sha256": "630e13ba1c3ea170f4bb1320736e4e7e36fbbe62077409fed403d5a99220d695",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "daham-sale-0533-0534-dec15"
+      ],
+      "description": "عروض السوق وبيع دحام الوضح",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
