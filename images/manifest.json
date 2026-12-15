@@ -44,6 +44,17 @@
       ],
       "description": "جرد المستودع قبل البيع",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0524.jpeg",
+      "sha256": "197a0cf8b732b78cbce224efb10e99a060167b4acd40bdd1b611d3189b19d36b",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "tribe-expired-listings-dec15"
+      ],
+      "description": "تأسيس القبيلة وانتهاء عرضين وعودة الخردة",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
