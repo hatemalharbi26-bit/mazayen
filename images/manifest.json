@@ -499,6 +499,19 @@
       "description": "Okaz wire and wood offers",
       "status": "pending",
       "path": "images/2026-12-15/ea901eef7ca04de10e392e340ae1f91d17f438f2a1b30ed30e9d9060ba7575a5.png"
+    },
+    {
+      "sha256": "e1841ffec1c5358c4d01a9fbb843917b518bd3b729b56ef3497091df88cbe675",
+      "original_name": "IMG_0567.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "cash-confirmed-0567-dec15"
+      ],
+      "description": "Confirmed cash and herd after breeding",
+      "status": "pending",
+      "path": "images/2026-12-15/e1841ffec1c5358c4d01a9fbb843917b518bd3b729b56ef3497091df88cbe675.jpeg"
     }
   ],
   "verification": {
