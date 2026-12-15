@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Riyadh",
+  "images": [],
+  "pending": [
+    {
+      "original_name": "IMG_0520",
+      "date": "2026-12-15",
+      "event_ids": [
+        "trade-two-listings-dec15"
+      ],
+      "description": "جرد ذكور التجارة",
+      "status": "original_unavailable"
+    },
+    {
+      "original_name": "IMG_0521",
+      "date": "2026-12-15",
+      "event_ids": [
+        "trade-two-listings-dec15"
+      ],
+      "description": "إضافة عرضين",
+      "status": "original_unavailable"
+    }
+  ],
+  "verification": {
+    "path": "images/_verification/base64-test.png",
+    "git_blob_sha": "837bdd6dc65c4c1d4ed8be1e57e43572abbf50e8",
+    "not_game_evidence": true
+  }
+}
