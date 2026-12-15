@@ -20,6 +20,30 @@
       ],
       "description": "إضافة عرضين",
       "status": "original_unavailable"
+    },
+    {
+      "original_name": "IMG_0523.jpeg",
+      "sha256": "d1ea8013d0f9fe8740d82d87f5028b2e83f26e0c8417f45910bc0db6eb6015b4",
+      "size_bytes": 168675,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "third-sale-wood-return-dec15"
+      ],
+      "description": "إشعار البيع الجديد وعودة الخشب",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0522.jpeg",
+      "sha256": "8f25ee28b7dbdc12c81ada9c96c2922e10950fd3d11cbeee9af8679760cbf9c0",
+      "size_bytes": 257538,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "third-sale-wood-return-dec15"
+      ],
+      "description": "جرد المستودع قبل البيع",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
