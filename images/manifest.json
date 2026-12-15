@@ -255,6 +255,30 @@
       ],
       "description": "عروض سوق عكاظ",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0544.jpeg",
+      "sha256": "c6d7f68bde07968bbd2612ba0090a8a89937590a522f5695d561ccc1dea781f0",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "bank-stock-discovery-dec15"
+      ],
+      "description": "البنك وسوق الأسهم",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0543.jpeg",
+      "sha256": "53db71068844b166698c101565c29c2f2bcc9345723ffee6ee8f34b0633355e3",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "bank-stock-discovery-dec15"
+      ],
+      "description": "البنك وسوق الأسهم",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
