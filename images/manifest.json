@@ -388,6 +388,19 @@
       "description": "Okaz iron and plastic offers",
       "status": "pending",
       "path": "images/2026-12-15/9bcda7d4a752e9157685d7b7eba62b5b1e6dcade4a199141935450e75df128b5.png"
+    },
+    {
+      "sha256": "8fa6f49ec175aa6ab9a69abc01709bc94848049533a158b470d7beaaa40f41d7",
+      "original_name": "IMG_0559.png",
+      "mime_type": "image/png",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "okaz-confirm-new-0559-dec15"
+      ],
+      "description": "Confirmed prior deliveries and new Okaz offers",
+      "status": "pending",
+      "path": "images/2026-12-15/8fa6f49ec175aa6ab9a69abc01709bc94848049533a158b470d7beaaa40f41d7.png"
     }
   ],
   "verification": {
