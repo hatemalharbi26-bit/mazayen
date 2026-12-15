@@ -183,6 +183,42 @@
       ],
       "description": "تأكيد خمسة عروض نشطة",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0539.jpeg",
+      "sha256": "a0450e35e3c96dcb3736cd23fafc5c71c01fb27ef58bc2b63f22278d52865721",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "yellow-market-confirmed-dec15"
+      ],
+      "description": "سوق فحول الصفر وتأكيد الرصيد",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0538.jpeg",
+      "sha256": "ae5639452cbe91b1f4a4f07c61ee33ed750356755782907add420f284b4fc7db",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "yellow-market-confirmed-dec15"
+      ],
+      "description": "سوق فحول الصفر وتأكيد الرصيد",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0537.jpeg",
+      "sha256": "2327a777a29c5aa6636f6603e2c7851e8d1a4bd5fd560cfeccd818477883a77f",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "yellow-market-confirmed-dec15"
+      ],
+      "description": "سوق فحول الصفر وتأكيد الرصيد",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
