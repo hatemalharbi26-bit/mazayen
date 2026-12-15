@@ -171,6 +171,18 @@
       "description": "Four active market listings confirmed",
       "status": "pending",
       "reason": "Original bytes not transferred to GitHub"
+    },
+    {
+      "original_name": "IMG_0536.png",
+      "sha256": "4e7e2d37019f7a6e1d1fadd473839c17514be95b82f2f4e98666d913d7d77925",
+      "mime_type": "image/png",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "offers-confirmed-img0536-dec15"
+      ],
+      "description": "تأكيد خمسة عروض نشطة",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
