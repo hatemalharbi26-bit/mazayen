@@ -1,7 +1,92 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Riyadh",
-  "images": [],
+  "images": [
+    {
+      "sha256": "5be9b7c92c5909479e5d9b801af688da79e3e94dc737db3e66dcc6030bc9443b",
+      "git_blob_sha": "bee24fd8807811387f8b09cc867690d456c4e666",
+      "path": "images/2026-12-15/5be9b7c92c5909479e5d9b801af688da79e3e94dc737db3e66dcc6030bc9443b.jpeg",
+      "original_name": "IMG_0561.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 205007,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "breeding-review-current-dec15"
+      ],
+      "description": "الفحول: ابن جلاده جاهز وزعيم الصفر وصانع المجد ووضاح"
+    },
+    {
+      "sha256": "b5557bc4fe98b4a21b1498597a8d0f3c86b4948e58c704d4b9acf725aeeeb6f3",
+      "git_blob_sha": "66ce544a3c935432be22e741e162ddf8a82e049b",
+      "path": "images/2026-12-15/b5557bc4fe98b4a21b1498597a8d0f3c86b4948e58c704d4b9acf725aeeeb6f3.jpeg",
+      "original_name": "IMG_0562.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 202767,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "breeding-review-current-dec15"
+      ],
+      "description": "الفحول: عزام والكايد وسطام وجمران وسليل الوضح"
+    },
+    {
+      "sha256": "1d79b664323f609fb1ef0e06ac1ce56348186b142de64049cad2c38380ef3d05",
+      "git_blob_sha": "3ade263ac66b5e378b9b797f67b101a83d3dc370",
+      "path": "images/2026-12-15/1d79b664323f609fb1ef0e06ac1ce56348186b142de64049cad2c38380ef3d05.jpeg",
+      "original_name": "IMG_0563.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 196814,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "breeding-review-current-dec15"
+      ],
+      "description": "نياق شيخة الوضح وأصيلة ونخبة والنادرة وخطامه"
+    },
+    {
+      "sha256": "a58aae30d2bccf8e6a949ddd923bddbd93a1942dd3bec3202646e45d5052821c",
+      "git_blob_sha": "ce887061da8814232f2693dd46f06e9bb45eef5b",
+      "path": "images/2026-12-15/a58aae30d2bccf8e6a949ddd923bddbd93a1942dd3bec3202646e45d5052821c.jpeg",
+      "original_name": "IMG_0564.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 195013,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "breeding-review-current-dec15"
+      ],
+      "description": "نياق سلطانة ومهابه وجوهرة ونارمين وفخر المجد"
+    },
+    {
+      "sha256": "1710867a9555157b76e04741421aee3e8ab20cb5f763041f9453b35af3de585b",
+      "git_blob_sha": "5f275ff49ad7eb75ae48c4deaeb45713e1082e4b",
+      "path": "images/2026-12-15/1710867a9555157b76e04741421aee3e8ab20cb5f763041f9453b35af3de585b.jpeg",
+      "original_name": "IMG_0565.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 191181,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "breeding-review-current-dec15"
+      ],
+      "description": "نياق عزوة وبنت عبدان وجلاده ومها الوضح وصفوة"
+    },
+    {
+      "sha256": "1e6e501d5a03821ac820f97ac91b2577cd4d85dac33a1742810e1d1231a813fd",
+      "git_blob_sha": "641131637504ecdcbd6bd63c8ef5beb419248778",
+      "path": "images/2026-12-15/1e6e501d5a03821ac820f97ac91b2577cd4d85dac33a1742810e1d1231a813fd.jpeg",
+      "original_name": "IMG_0566.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 189639,
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "breeding-review-current-dec15"
+      ],
+      "description": "نياق دره ووارثة وعزوة وبنت عبدان وجلاده"
+    }
+  ],
   "pending": [
     {
       "original_name": "IMG_0520",
