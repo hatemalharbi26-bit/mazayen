@@ -401,6 +401,19 @@
       "description": "Confirmed prior deliveries and new Okaz offers",
       "status": "pending",
       "path": "images/2026-12-15/8fa6f49ec175aa6ab9a69abc01709bc94848049533a158b470d7beaaa40f41d7.png"
+    },
+    {
+      "sha256": "ea901eef7ca04de10e392e340ae1f91d17f438f2a1b30ed30e9d9060ba7575a5",
+      "original_name": "IMG_0560.png",
+      "mime_type": "image/png",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "okaz-confirm-new-0560-dec15"
+      ],
+      "description": "Okaz wire and wood offers",
+      "status": "pending",
+      "path": "images/2026-12-15/ea901eef7ca04de10e392e340ae1f91d17f438f2a1b30ed30e9d9060ba7575a5.png"
     }
   ],
   "verification": {
