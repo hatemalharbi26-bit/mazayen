@@ -512,6 +512,19 @@
       "description": "Confirmed cash and herd after breeding",
       "status": "pending",
       "path": "images/2026-12-15/e1841ffec1c5358c4d01a9fbb843917b518bd3b729b56ef3497091df88cbe675.jpeg"
+    },
+    {
+      "sha256": "b5a589811184e0c013f35497408f69ae40f69ec2807084e89443dc0352407c07",
+      "original_name": "IMG_0568.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "cars-return-0568-dec15"
+      ],
+      "description": "Confirmed cash and inventory after both cars return",
+      "status": "pending",
+      "path": "images/2026-12-15/b5a589811184e0c013f35497408f69ae40f69ec2807084e89443dc0352407c07.jpeg"
     }
   ],
   "verification": {
