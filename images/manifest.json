@@ -66,6 +66,76 @@
       ],
       "description": "جرد حمولة الخردة",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0526.jpeg",
+      "sha256": "f794898aed532db45f4d374a1f0af70dd12d7c8e6541d12c66fd6f17bca91eda",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0527.jpeg",
+      "sha256": "59481f4f794e55ab262288e08e738883dd801172ae29fe4bca3f50bde6adbf0f",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0528.jpeg",
+      "sha256": "fedfb55469083ae1d38086b18a9c75516ef9a181b6dbee89c5b802a563cc44fa",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0529.jpeg",
+      "sha256": "31084026f1eb5600dc86ae1091ccb496448159d6dd328717a13161b129e1822e",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0530.jpeg",
+      "sha256": "540b516ff6fc51962533e89db942b06578e5be6845ea7021d4a3ac7ac3b58f08",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0531.jpeg",
+      "sha256": "148cceaba71d5ecbe19f37f85a7c2b28c3ca03f2e7517fdae51b72f51696de15",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0532.jpeg",
+      "sha256": "5541e98011c49265108827b495d8348c33abffe2726ca015bc4d0cb012a4b088",
+      "date": "2026-12-15",
+      "event_ids": [
+        "roster-review-0526-0532-dec15"
+      ],
+      "description": "جرد ومراجعة مرشحي البيع",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
