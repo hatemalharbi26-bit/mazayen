@@ -158,6 +158,19 @@
       ],
       "description": "عروض السوق وبيع دحام الوضح",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "sha256": "3e21e47a035f543e1f3ecd13a088cf93159101d2df9872886b122b3a5b51e8de",
+      "original_name": "IMG_0535.png",
+      "mime_type": "image/png",
+      "date": "2026-12-15",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "offers-confirmed-img0535-dec15"
+      ],
+      "description": "Four active market listings confirmed",
+      "status": "pending",
+      "reason": "Original bytes not transferred to GitHub"
     }
   ],
   "verification": {
