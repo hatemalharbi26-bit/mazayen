@@ -231,6 +231,18 @@
       ],
       "description": "فرصة تجارة ذكر وضح2303",
       "status": "original_transfer_unavailable"
+    },
+    {
+      "original_name": "IMG_0541.jpeg",
+      "sha256": "b8ca8f37133793ca925d82629680dd4d05b7148645e9f32ef28985eabdbd24bb",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-15",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "cars-return-img0541-dec15"
+      ],
+      "description": "عودة السيارتين وجرد المستودع",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
