@@ -895,6 +895,18 @@
       ],
       "description": "العروض الخمسة المعدلة",
       "status": "pending"
+    },
+    {
+      "sha256": "642f97f9b592678a2c9d44c75926687044f50a30792acd8861e83e9b054fb744",
+      "original_name": "IMG_0600.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "date_basis": "game session",
+      "event_ids": [
+        "okaz-0600-offers-dec16"
+      ],
+      "description": "عروض عكاظ الحديد",
+      "status": "pending"
     }
   ],
   "verification": {
