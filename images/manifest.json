@@ -679,6 +679,114 @@
       "description": "Pen mechanics",
       "status": "pending",
       "path": "images/2026-12-16/ae8ff9f80f58cf15663799e201decf01754283e9ee7f03df7dbc7a170b8b326c.png"
+    },
+    {
+      "sha256": "ac7cd759b23afd37800fcee4dc6ccf7b634f933667f0db0bd3d3a479977eedb6",
+      "original_name": "IMG_0582.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "النادرة birth report",
+      "status": "pending",
+      "path": "images/2026-12-16/ac7cd759b23afd37800fcee4dc6ccf7b634f933667f0db0bd3d3a479977eedb6.png"
+    },
+    {
+      "sha256": "bfbdcb29fa3c8d9195b1fc621beb25412c2094fecd80ee9a44f3d5099fc1be0f",
+      "original_name": "IMG_0583.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "النادرة birth profile",
+      "status": "pending",
+      "path": "images/2026-12-16/bfbdcb29fa3c8d9195b1fc621beb25412c2094fecd80ee9a44f3d5099fc1be0f.png"
+    },
+    {
+      "sha256": "18ec7caa3527efaa2694a72eeaa8387070897de9805e97f74646d09a4529e9a7",
+      "original_name": "IMG_0584.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "النادرة birth pedigree",
+      "status": "pending",
+      "path": "images/2026-12-16/18ec7caa3527efaa2694a72eeaa8387070897de9805e97f74646d09a4529e9a7.png"
+    },
+    {
+      "sha256": "3c447d91c0ef7a83321750933cf586af6213400d5966e7acb06b0503e8a1ce47",
+      "original_name": "IMG_0585.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "صفوة birth report",
+      "status": "pending",
+      "path": "images/2026-12-16/3c447d91c0ef7a83321750933cf586af6213400d5966e7acb06b0503e8a1ce47.png"
+    },
+    {
+      "sha256": "d0b200ef5e2f2e525b73547525b2076985598ea0dc0b6b4f1eff8a650416ea1f",
+      "original_name": "IMG_0586.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "صفوة birth profile",
+      "status": "pending",
+      "path": "images/2026-12-16/d0b200ef5e2f2e525b73547525b2076985598ea0dc0b6b4f1eff8a650416ea1f.png"
+    },
+    {
+      "sha256": "e3b73c3e5051374c309867c7f9eccd74bee7e0be193e70e95796308b41b2736e",
+      "original_name": "IMG_0587.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "صفوة birth pedigree",
+      "status": "pending",
+      "path": "images/2026-12-16/e3b73c3e5051374c309867c7f9eccd74bee7e0be193e70e95796308b41b2736e.png"
+    },
+    {
+      "sha256": "2b4b0232e23cb08a33f05088f9cd96f0656c704e7df52c481a67e865ee4d43a7",
+      "original_name": "IMG_0588.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "نارمين birth report",
+      "status": "pending",
+      "path": "images/2026-12-16/2b4b0232e23cb08a33f05088f9cd96f0656c704e7df52c481a67e865ee4d43a7.png"
+    },
+    {
+      "sha256": "9fecb9c67ed2f6cce75cd4022da31ca6d4315b7b59f033b124294e7130bd8298",
+      "original_name": "IMG_0589.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "نارمين birth profile",
+      "status": "pending",
+      "path": "images/2026-12-16/9fecb9c67ed2f6cce75cd4022da31ca6d4315b7b59f033b124294e7130bd8298.png"
+    },
+    {
+      "sha256": "901b8cd4f08a7ab5f71b9c0ccfec664f1b116ee5efffe7f194af8d6b563b2125",
+      "original_name": "IMG_0590.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "births-0582-0590-dec16"
+      ],
+      "description": "نارمين birth pedigree",
+      "status": "pending",
+      "path": "images/2026-12-16/901b8cd4f08a7ab5f71b9c0ccfec664f1b116ee5efffe7f194af8d6b563b2125.png"
     }
   ],
   "verification": {
