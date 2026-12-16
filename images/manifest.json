@@ -907,6 +907,19 @@
       ],
       "description": "عروض عكاظ الحديد",
       "status": "pending"
+    },
+    {
+      "sha256": "a76c5a16b794db8a361270996f2b6daf200e1e9877a0c46b211079551f678616",
+      "original_name": "IMG_0602.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 353683,
+      "date": "2026-12-16",
+      "date_basis": "تاريخ الاستلام بالرياض",
+      "event_ids": [
+        "cash-confirmed-0602-dec16"
+      ],
+      "description": "تأكيد النقد والجرد بعد بيع الحديد",
+      "status": "original_transfer_unavailable"
     }
   ],
   "verification": {
