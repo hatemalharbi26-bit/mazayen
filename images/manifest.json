@@ -590,6 +590,71 @@
       "description": "Wazan chart and confirmed refill balance",
       "status": "pending",
       "path": "images/2026-12-15/a10a6d6431a250303e3ac94cbfaa2f238a415477b3e5206fc11fcda24dae8e08.jpeg"
+    },
+    {
+      "sha256": "fff2ff984754b99bd875c8e03b1955b7ff6d43c4a2f4b2e36b3b379938fc905c",
+      "original_name": "IMG_0575.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "morning-update-0575-0579-dec16"
+      ],
+      "description": "Morning reward inventory and stock update",
+      "status": "pending",
+      "path": "images/2026-12-16/fff2ff984754b99bd875c8e03b1955b7ff6d43c4a2f4b2e36b3b379938fc905c.png"
+    },
+    {
+      "sha256": "7b49b13e3a45736eed2e790651ddd32ffd7d28ad7257dd0ea63adde5734123d9",
+      "original_name": "IMG_0576.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-16",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "morning-update-0575-0579-dec16"
+      ],
+      "description": "Morning reward inventory and stock update",
+      "status": "pending",
+      "path": "images/2026-12-16/7b49b13e3a45736eed2e790651ddd32ffd7d28ad7257dd0ea63adde5734123d9.jpeg"
+    },
+    {
+      "sha256": "2da8875a9a5b7fc89479ee734de6ed6a0e582feb32246f0cf1efad8ae47e9dc2",
+      "original_name": "IMG_0577.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-16",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "morning-update-0575-0579-dec16"
+      ],
+      "description": "Morning reward inventory and stock update",
+      "status": "pending",
+      "path": "images/2026-12-16/2da8875a9a5b7fc89479ee734de6ed6a0e582feb32246f0cf1efad8ae47e9dc2.jpeg"
+    },
+    {
+      "sha256": "cf6a9fe98457ed500959b75e9227b89b9d793dcbdd573fcbeebd885a202777a4",
+      "original_name": "IMG_0578.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-16",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "morning-update-0575-0579-dec16"
+      ],
+      "description": "Morning reward inventory and stock update",
+      "status": "pending",
+      "path": "images/2026-12-16/cf6a9fe98457ed500959b75e9227b89b9d793dcbdd573fcbeebd885a202777a4.jpeg"
+    },
+    {
+      "sha256": "73f83af5164cee0cebe0afd37ecbb243e7fd8bb28127cc2fc76fe0b417150989",
+      "original_name": "IMG_0579.jpeg",
+      "mime_type": "image/jpeg",
+      "date": "2026-12-16",
+      "date_basis": "conversation date",
+      "event_ids": [
+        "morning-update-0575-0579-dec16"
+      ],
+      "description": "Morning reward inventory and stock update",
+      "status": "pending",
+      "path": "images/2026-12-16/73f83af5164cee0cebe0afd37ecbb243e7fd8bb28127cc2fc76fe0b417150989.jpeg"
     }
   ],
   "verification": {
