@@ -859,6 +859,30 @@
       "description": "ابن عزوة المجد سلالة",
       "status": "pending",
       "path": "images/2026-12-16/c1fee6ab44acb5b204d3138b8d5a658cd9a654442c2ac88a27c12eb7d98eb5c6.png"
+    },
+    {
+      "sha256": "ccaf428a830f3a3544ccbf1d1f845fbbb2c237abe704053eda3ff6f12f3530ff",
+      "original_name": "IMG_0597.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "correction-0597-0598-dec16"
+      ],
+      "description": "بطاقة مصححة لابن سلطانة الصفر",
+      "status": "pending",
+      "path": "images/2026-12-16/ccaf428a830f3a3544ccbf1d1f845fbbb2c237abe704053eda3ff6f12f3530ff.png"
+    },
+    {
+      "sha256": "6b7659ff04cc3be2406180a50708413890558fa706d21ad18084f16804879a8e",
+      "original_name": "IMG_0598.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "correction-0597-0598-dec16"
+      ],
+      "description": "شجرة ابن سلطانة الصفر",
+      "status": "pending",
+      "path": "images/2026-12-16/6b7659ff04cc3be2406180a50708413890558fa706d21ad18084f16804879a8e.png"
     }
   ],
   "verification": {
