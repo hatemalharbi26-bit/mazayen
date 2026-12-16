@@ -655,6 +655,30 @@
       "description": "Morning reward inventory and stock update",
       "status": "pending",
       "path": "images/2026-12-16/73f83af5164cee0cebe0afd37ecbb243e7fd8bb28127cc2fc76fe0b417150989.jpeg"
+    },
+    {
+      "sha256": "d929665adad2f477ddd5542d8892f5d61aa0b78024ed6cd99e4224e63ebef69e",
+      "original_name": "IMG_0581.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "pens-rules-dec16"
+      ],
+      "description": "Pen mechanics",
+      "status": "pending",
+      "path": "images/2026-12-16/d929665adad2f477ddd5542d8892f5d61aa0b78024ed6cd99e4224e63ebef69e.png"
+    },
+    {
+      "sha256": "ae8ff9f80f58cf15663799e201decf01754283e9ee7f03df7dbc7a170b8b326c",
+      "original_name": "IMG_0580.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "event_ids": [
+        "pens-rules-dec16"
+      ],
+      "description": "Pen mechanics",
+      "status": "pending",
+      "path": "images/2026-12-16/ae8ff9f80f58cf15663799e201decf01754283e9ee7f03df7dbc7a170b8b326c.png"
     }
   ],
   "verification": {
