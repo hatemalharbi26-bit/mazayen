@@ -883,6 +883,18 @@
       "description": "شجرة ابن سلطانة الصفر",
       "status": "pending",
       "path": "images/2026-12-16/6b7659ff04cc3be2406180a50708413890558fa706d21ad18084f16804879a8e.png"
+    },
+    {
+      "sha256": "d99d47ce8451371c60f7c38cadf0d640251065d5a4c8b17e41fed4db5683b207",
+      "original_name": "IMG_0599.png",
+      "mime_type": "image/png",
+      "date": "2026-12-16",
+      "date_basis": "game session",
+      "event_ids": [
+        "active-listings-0599-dec16"
+      ],
+      "description": "العروض الخمسة المعدلة",
+      "status": "pending"
     }
   ],
   "verification": {
