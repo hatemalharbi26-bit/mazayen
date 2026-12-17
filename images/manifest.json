@@ -379,6 +379,118 @@
         "dec17-morning-refill-reconciled-0684"
       ],
       "description": "رصيد الصباح والجرد بعد عودة وإرسال السيارتين"
+    },
+    {
+      "sha256": "0b82c5dcaab8766cb0a4dbbe2e85b1a5d0d3522e47118257590d10cbbbf68b55",
+      "git_blob_sha": "da8031a72dd8dc5aca54c900dec1fd7c4298f57f",
+      "path": "images/2026-12-17/0b82c5dcaab8766cb0a4dbbe2e85b1a5d0d3522e47118257590d10cbbbf68b55.png",
+      "original_name": "IMG_0685.png",
+      "mime_type": "image/png",
+      "size_bytes": 887562,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "تقرير بنت فخر المجد × خلدون"
+    },
+    {
+      "sha256": "26abcc09ffb717505a1160885e40f19a6f6fc2dff3c6fe5b4438e678812ba66a",
+      "git_blob_sha": "4ab15d4a6b69c06b97cf71a9e77f8e65ef4bbfdc",
+      "path": "images/2026-12-17/26abcc09ffb717505a1160885e40f19a6f6fc2dff3c6fe5b4438e678812ba66a.png",
+      "original_name": "IMG_0686.png",
+      "mime_type": "image/png",
+      "size_bytes": 702950,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "بطاقة بنت فخر المجد 2323"
+    },
+    {
+      "sha256": "e48e03b92a23888827aad23a463eb56543d6237b4a8d78274aaf8172da643536",
+      "git_blob_sha": "f8538c19af0564d1d7a58d5e2eb20d5f9ce43617",
+      "path": "images/2026-12-17/e48e03b92a23888827aad23a463eb56543d6237b4a8d78274aaf8172da643536.png",
+      "original_name": "IMG_0687.png",
+      "mime_type": "image/png",
+      "size_bytes": 889602,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "تقرير بنت نخبة المجد × خلدون"
+    },
+    {
+      "sha256": "ce1998637bdf73df4d25305727aaea0ac54e6976c9d6e6434f55e6b3e978ab37",
+      "git_blob_sha": "88d5b701b19e3d134fe5c81f621c9e17ab91831f",
+      "path": "images/2026-12-17/ce1998637bdf73df4d25305727aaea0ac54e6976c9d6e6434f55e6b3e978ab37.png",
+      "original_name": "IMG_0688.png",
+      "mime_type": "image/png",
+      "size_bytes": 699307,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "بطاقة بنت نخبة المجد 2280"
+    },
+    {
+      "sha256": "5217d59d4d0b1ad4c558f7fbf916052517933903eb82d9746266ad3baa08c2eb",
+      "git_blob_sha": "b5aac9cf873095c30e59627806dbee4a084d7709",
+      "path": "images/2026-12-17/5217d59d4d0b1ad4c558f7fbf916052517933903eb82d9746266ad3baa08c2eb.png",
+      "original_name": "IMG_0689.png",
+      "mime_type": "image/png",
+      "size_bytes": 887092,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "تقرير ابن نارمين × ابن جلاده"
+    },
+    {
+      "sha256": "df20b6f74159aba03db0b5efc24ec80b8dcea036ead5f4e647642738425d23f6",
+      "git_blob_sha": "ad0ab94aa267522e4b07630a2d6a0c6f7541e0b5",
+      "path": "images/2026-12-17/df20b6f74159aba03db0b5efc24ec80b8dcea036ead5f4e647642738425d23f6.png",
+      "original_name": "IMG_0690.png",
+      "mime_type": "image/png",
+      "size_bytes": 689564,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "بطاقة ابن نارمين 2332"
+    },
+    {
+      "sha256": "5276ccad37f70ca47d5182400b9bd57a603e70c1fbfd617afd7116765e5b5bd7",
+      "git_blob_sha": "8b528e0a96f0f046d9650e18766e72a9b6f2506d",
+      "path": "images/2026-12-17/5276ccad37f70ca47d5182400b9bd57a603e70c1fbfd617afd7116765e5b5bd7.png",
+      "original_name": "IMG_0691.png",
+      "mime_type": "image/png",
+      "size_bytes": 876753,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "تقرير بنت نخبة الصفر × الكايد"
+    },
+    {
+      "sha256": "f150a16f8e87401e37fc91546e325dc60361a72b3509897095a1b5e4ad3d7924",
+      "git_blob_sha": "6c7078771167ee40ed207922eeb46bfe08a7fc78",
+      "path": "images/2026-12-17/f150a16f8e87401e37fc91546e325dc60361a72b3509897095a1b5e4ad3d7924.png",
+      "original_name": "IMG_0692.png",
+      "mime_type": "image/png",
+      "size_bytes": 690354,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-four-births-0685-0692"
+      ],
+      "description": "بطاقة بنت نخبة الصفر 2337"
     }
   ],
   "pending": [
