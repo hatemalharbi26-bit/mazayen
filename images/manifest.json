@@ -1037,6 +1037,20 @@
         "dec17-okaz-aburashid-26292"
       ],
       "description": "عرض أبو راشد26292 وأبو فهيد157 في سوق عكاظ"
+    },
+    {
+      "sha256": "e3b637f35a57f316e5359cf8bcda167a5085bd27ee0700cd5dfa6c84ca533d1c",
+      "git_blob_sha": "9378a479aa07cc869e7eac937059de21356d5812",
+      "path": "images/2026-12-18/e3b637f35a57f316e5359cf8bcda167a5085bd27ee0700cd5dfa6c84ca533d1c.jpeg",
+      "original_name": "IMG_0733.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 233662,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-market-female-yellow-0733"
+      ],
+      "description": "سوق إناث الصفر وتحديث الرصيد والعدد"
     }
   ],
   "pending": [
