@@ -1009,6 +1009,20 @@
         "dec17-stocks-0726-0729"
       ],
       "description": "المقاولات وحفر"
+    },
+    {
+      "sha256": "d1a948b256ee045e325612bb9b3de4fed5a659417387173b1c531921379d307e",
+      "git_blob_sha": "a1148776634174f7b153d695e70a1ae7644bbe89",
+      "path": "images/2026-12-17/d1a948b256ee045e325612bb9b3de4fed5a659417387173b1c531921379d307e.png",
+      "original_name": "IMG_0730.png",
+      "mime_type": "image/png",
+      "size_bytes": 748390,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-two-sales-0730"
+      ],
+      "description": "العروض الثلاثة بعد بيع سنام الوضح وابن مهيبة الوضح"
     }
   ],
   "pending": [
