@@ -561,6 +561,34 @@
         "dec17-active-listings-0697"
       ],
       "description": "العروض الأربعة الفعلية"
+    },
+    {
+      "sha256": "a7a58bdb30f2c867f03fbbaf7e6ab8bc0cfc45e4c01c4ee3dbe17b1710eb6192",
+      "git_blob_sha": "4bd001b60ea79506c87ccfbd05f9d80b2f464231",
+      "path": "images/2026-12-17/a7a58bdb30f2c867f03fbbaf7e6ab8bc0cfc45e4c01c4ee3dbe17b1710eb6192.jpeg",
+      "original_name": "IMG_0699.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 236788,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-market-opportunities-0698-0699"
+      ],
+      "description": "عروض الحمر"
+    },
+    {
+      "sha256": "d9f49780899bd966144632d0d0509256e4da0fbc896762694244b36d2d13825e",
+      "git_blob_sha": "0d5fa02cad900b56c1c5f6d7b626a471dc6908a1",
+      "path": "images/2026-12-17/d9f49780899bd966144632d0d0509256e4da0fbc896762694244b36d2d13825e.jpeg",
+      "original_name": "IMG_0698.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 234155,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-market-opportunities-0698-0699"
+      ],
+      "description": "فرص تجارة الوضح"
     }
   ],
   "pending": [
