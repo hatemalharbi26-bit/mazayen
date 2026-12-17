@@ -841,6 +841,90 @@
         "dec17-afternoon-four-births-0710-0717"
       ],
       "description": "بطاقة ابن نخبة الصفر 2330"
+    },
+    {
+      "sha256": "5e3dd436b0d52607d842238f282d248e42786bd2855723a4f8972bc8148d0156",
+      "git_blob_sha": "6ba33d993b74c19aa6c52d20cedebf1a49231783",
+      "path": "images/2026-12-17/5e3dd436b0d52607d842238f282d248e42786bd2855723a4f8972bc8148d0156.png",
+      "original_name": "IMG_0719.png",
+      "mime_type": "image/png",
+      "size_bytes": 601696,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-three-births-0718-0723"
+      ],
+      "description": "بطاقة ابن رفعة المجد 2326"
+    },
+    {
+      "sha256": "5223bf1e6f56b5af1a04f73738561d890d000ec3fcac757656590a5bf2a1405c",
+      "git_blob_sha": "9b2104ffdd40d8db71213bef712bc9fef491b86a",
+      "path": "images/2026-12-17/5223bf1e6f56b5af1a04f73738561d890d000ec3fcac757656590a5bf2a1405c.png",
+      "original_name": "IMG_0718.png",
+      "mime_type": "image/png",
+      "size_bytes": 670313,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-three-births-0718-0723"
+      ],
+      "description": "تقرير ابن رفعة المجد × خلدون 2326"
+    },
+    {
+      "sha256": "dfccaf02936ab7e239b3a97543e0f2489aa1588243ab706c0328ada87fbdabe2",
+      "git_blob_sha": "7530ebad9dfed670243f2c7f1c5ddad60ec687d1",
+      "path": "images/2026-12-17/dfccaf02936ab7e239b3a97543e0f2489aa1588243ab706c0328ada87fbdabe2.png",
+      "original_name": "IMG_0720.png",
+      "mime_type": "image/png",
+      "size_bytes": 648929,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-three-births-0718-0723"
+      ],
+      "description": "تقرير ابن مهيبة الوضح × ابن جلاده 2312"
+    },
+    {
+      "sha256": "646d6a3c49bd7082ea4866139fe367b12b41edb1b9bd9597c2b1763cf672254b",
+      "git_blob_sha": "9c957802033520f539dd7c414550ed929a352450",
+      "path": "images/2026-12-17/646d6a3c49bd7082ea4866139fe367b12b41edb1b9bd9597c2b1763cf672254b.png",
+      "original_name": "IMG_0721.png",
+      "mime_type": "image/png",
+      "size_bytes": 604202,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-three-births-0718-0723"
+      ],
+      "description": "بطاقة ابن مهيبة الوضح 2312"
+    },
+    {
+      "sha256": "efc1c6381e6c4a63149a656028d68f9e766a5d0eaadab38f8c62f3320d625fbd",
+      "git_blob_sha": "9bd6b9f1f234a090fc5e60f66584d00af71dce28",
+      "path": "images/2026-12-17/efc1c6381e6c4a63149a656028d68f9e766a5d0eaadab38f8c62f3320d625fbd.png",
+      "original_name": "IMG_0723.png",
+      "mime_type": "image/png",
+      "size_bytes": 603685,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-three-births-0718-0723"
+      ],
+      "description": "بطاقة ابن ذهبية الصفر 2342"
+    },
+    {
+      "sha256": "8799c1d1af90eec5fb3725b33efc57fe24515b679e224820c48798868620bae4",
+      "git_blob_sha": "909dbcc87521f4ffcc0fa6cf80b5aad915413448",
+      "path": "images/2026-12-17/8799c1d1af90eec5fb3725b33efc57fe24515b679e224820c48798868620bae4.png",
+      "original_name": "IMG_0722.png",
+      "mime_type": "image/png",
+      "size_bytes": 648936,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-three-births-0718-0723"
+      ],
+      "description": "تقرير ابن ذهبية الصفر × الكايد 2342"
     }
   ],
   "pending": [
