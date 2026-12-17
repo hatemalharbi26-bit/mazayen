@@ -953,6 +953,62 @@
         "dec17-listings-stock-0724-0725"
       ],
       "description": "جرد المستودع والرصيد"
+    },
+    {
+      "sha256": "09a3050c751711752507246aff8cd4e0a99fc3d18d94c861515fb4e85e69d596",
+      "git_blob_sha": "2f1c454e184b5b905b06f873fed24f2da9435a17",
+      "path": "images/2026-12-17/09a3050c751711752507246aff8cd4e0a99fc3d18d94c861515fb4e85e69d596.jpeg",
+      "original_name": "IMG_0726.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 176181,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stocks-0726-0729"
+      ],
+      "description": "بت مزاين والمزارع"
+    },
+    {
+      "sha256": "4ea1813ccb98cb540ac35851c4dfe6b71d8affc41491b0b4838a8f36d816d92c",
+      "git_blob_sha": "ef65434728d3a44a1dd4b238c132a5d793b97366",
+      "path": "images/2026-12-17/4ea1813ccb98cb540ac35851c4dfe6b71d8affc41491b0b4838a8f36d816d92c.jpeg",
+      "original_name": "IMG_0727.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 180535,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stocks-0726-0729"
+      ],
+      "description": "مزاينكو والأعلاف"
+    },
+    {
+      "sha256": "8019300af92c91eec8a9f382f9456c298ca67923fad7b33f87e73963acee1f69",
+      "git_blob_sha": "9acfb28519865393fa064e482e5df3f1d32ebfb5",
+      "path": "images/2026-12-17/8019300af92c91eec8a9f382f9456c298ca67923fad7b33f87e73963acee1f69.jpeg",
+      "original_name": "IMG_0728.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 190086,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stocks-0726-0729"
+      ],
+      "description": "وزن والمقاولات"
+    },
+    {
+      "sha256": "16217432ff57748f2604cc99e4758d1de661a18ae9f82b7e6bc3d1060637f7ed",
+      "git_blob_sha": "6544787ab0102c17de94d4fdbef58285be8d24eb",
+      "path": "images/2026-12-17/16217432ff57748f2604cc99e4758d1de661a18ae9f82b7e6bc3d1060637f7ed.jpeg",
+      "original_name": "IMG_0729.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 185896,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stocks-0726-0729"
+      ],
+      "description": "المقاولات وحفر"
     }
   ],
   "pending": [
