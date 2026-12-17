@@ -1079,6 +1079,20 @@
         "dec18-feeds-sale121-cars-listings-reset"
       ],
       "description": "صورة سابقة على بيع الأعلاف عند121؛ قيمة المحفظة5445 وربح720"
+    },
+    {
+      "sha256": "24e8189687316f2093619501c315e1387e40f2b6d81f1deda4255bcae2cbb05e",
+      "git_blob_sha": "355eb0bc1c642a02226e1c3c1aa3a41cc0c6c902",
+      "path": "images/2026-12-18/24e8189687316f2093619501c315e1387e40f2b6d81f1deda4255bcae2cbb05e.jpeg",
+      "original_name": "IMG_0735.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 240895,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-yellow-male-market-0735"
+      ],
+      "description": "سوق الصفر البالغة، الرصيد420780 والماء والعلف ممتلئان"
     }
   ],
   "pending": [
