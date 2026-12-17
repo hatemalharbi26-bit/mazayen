@@ -547,6 +547,20 @@
         "dec17-stock-market-0693-0696"
       ],
       "description": "بت مزاين والمزارع"
+    },
+    {
+      "sha256": "eb7cb25b6e5b9bbb60e6345cab84cadf9834e5a5ffdb4e4d15e4f3667970aed9",
+      "git_blob_sha": "d31446180c710d160e84553c5f1e21f73f81390e",
+      "path": "images/2026-12-17/eb7cb25b6e5b9bbb60e6345cab84cadf9834e5a5ffdb4e4d15e4f3667970aed9.png",
+      "original_name": "IMG_0697.png",
+      "mime_type": "image/png",
+      "size_bytes": 747363,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-active-listings-0697"
+      ],
+      "description": "العروض الأربعة الفعلية"
     }
   ],
   "pending": [
