@@ -617,6 +617,118 @@
         "dec17-white-females-market-0700-0701"
       ],
       "description": "سوق إناث الوضح"
+    },
+    {
+      "sha256": "6dfd1ab81243679972b2e5c6d85920ca95d8c65d8447fecea7037179d6547314",
+      "git_blob_sha": "a72fd907af41b9dc77e3c8ce47ddcd414b1ce825",
+      "path": "images/2026-12-17/6dfd1ab81243679972b2e5c6d85920ca95d8c65d8447fecea7037179d6547314.png",
+      "original_name": "IMG_0703.png",
+      "mime_type": "image/png",
+      "size_bytes": 596460,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "بطاقة بنت عزوة المجد 2318"
+    },
+    {
+      "sha256": "949db2b1d4762b229b8a6a55b523011ba0d296b437759101415b4c023521ec86",
+      "git_blob_sha": "a6c196cec29ed6d1c97396e0b06d9b255f5fc756",
+      "path": "images/2026-12-17/949db2b1d4762b229b8a6a55b523011ba0d296b437759101415b4c023521ec86.png",
+      "original_name": "IMG_0702.png",
+      "mime_type": "image/png",
+      "size_bytes": 666401,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "تقرير بنت عزوة المجد × خلدون 2318"
+    },
+    {
+      "sha256": "0158061720ff648831548de8f536059275dec0005eeae4fcf9ee038b211cedd1",
+      "git_blob_sha": "d08722cb4ff48fab810f6022a4b494e99cfe2320",
+      "path": "images/2026-12-17/0158061720ff648831548de8f536059275dec0005eeae4fcf9ee038b211cedd1.png",
+      "original_name": "IMG_0704.png",
+      "mime_type": "image/png",
+      "size_bytes": 668367,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "تقرير بنت سلطانة الصفر × الكايد 2334"
+    },
+    {
+      "sha256": "8b6cdb7f9968e504590dd5ab4ad4ce5f5161c9ee6dcdef2ca10f495101a7a04c",
+      "git_blob_sha": "76b20732562c4f1ff18f34a73301886af9efb902",
+      "path": "images/2026-12-17/8b6cdb7f9968e504590dd5ab4ad4ce5f5161c9ee6dcdef2ca10f495101a7a04c.png",
+      "original_name": "IMG_0705.png",
+      "mime_type": "image/png",
+      "size_bytes": 594208,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "بطاقة بنت سلطانة الصفر 2334"
+    },
+    {
+      "sha256": "7cdb5027a5788773af5fa2848fbc22e9cad7bcb5a39a5a29e781730d7e1874d6",
+      "git_blob_sha": "65cf6fe449b7203c53854c23ca33ba7ee3be2563",
+      "path": "images/2026-12-17/7cdb5027a5788773af5fa2848fbc22e9cad7bcb5a39a5a29e781730d7e1874d6.png",
+      "original_name": "IMG_0707.png",
+      "mime_type": "image/png",
+      "size_bytes": 595945,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "بطاقة ابن نارمين 2331"
+    },
+    {
+      "sha256": "c6d014fdac7a55992ca8bc9f0f2f840c595aea71063b04e64976181a29920a63",
+      "git_blob_sha": "302d6c06968e5eb7ce9ed8df17b30b8b37b9d6fc",
+      "path": "images/2026-12-17/c6d014fdac7a55992ca8bc9f0f2f840c595aea71063b04e64976181a29920a63.png",
+      "original_name": "IMG_0706.png",
+      "mime_type": "image/png",
+      "size_bytes": 671595,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "تقرير ابن نارمين × ابن جلاده 2331"
+    },
+    {
+      "sha256": "117e2a4b8fb410775056fd6b3797b84ea275190ac7142b980463d5d92ffbc6c3",
+      "git_blob_sha": "e3df81180f26bfa0c8c1d780c3a7bb4d28975954",
+      "path": "images/2026-12-17/117e2a4b8fb410775056fd6b3797b84ea275190ac7142b980463d5d92ffbc6c3.png",
+      "original_name": "IMG_0708.png",
+      "mime_type": "image/png",
+      "size_bytes": 659967,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "تقرير بنت فخر المجد × خلدون 2317"
+    },
+    {
+      "sha256": "f6a552547163f0750e97e42c02b37ba1736a0f2696a3b9b21eeaae55beacb53b",
+      "git_blob_sha": "d4cb5805f11cb6f345827ea46ba8509c2bf20b23",
+      "path": "images/2026-12-17/f6a552547163f0750e97e42c02b37ba1736a0f2696a3b9b21eeaae55beacb53b.png",
+      "original_name": "IMG_0709.png",
+      "mime_type": "image/png",
+      "size_bytes": 592583,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0702-0709"
+      ],
+      "description": "بطاقة بنت فخر المجد 2317"
     }
   ],
   "pending": [
