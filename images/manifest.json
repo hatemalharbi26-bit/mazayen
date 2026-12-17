@@ -365,6 +365,20 @@
         "confirmed-full-herd-evening-dec16-2026"
       ],
       "description": "عرض سنام الوضح"
+    },
+    {
+      "sha256": "74a5a8f88817611176d952ff60ec4560941b8abd159140c3eaf3a79002aa2bc9",
+      "git_blob_sha": "80d6739f3969d75106e68257b538fa361341e22e",
+      "path": "images/2026-12-17/74a5a8f88817611176d952ff60ec4560941b8abd159140c3eaf3a79002aa2bc9.jpeg",
+      "original_name": "IMG_0684.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 265730,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-morning-refill-reconciled-0684"
+      ],
+      "description": "رصيد الصباح والجرد بعد عودة وإرسال السيارتين"
     }
   ],
   "pending": [
