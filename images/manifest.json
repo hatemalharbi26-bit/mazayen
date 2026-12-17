@@ -1093,6 +1093,20 @@
         "dec18-yellow-male-market-0735"
       ],
       "description": "سوق الصفر البالغة، الرصيد420780 والماء والعلف ممتلئان"
+    },
+    {
+      "sha256": "ed69effebc0b527e08de57cb48b7a926d1d3c0e491ff443941f86c853d1ec92a",
+      "git_blob_sha": "2992c9cf6254b7076338d86f51a6fc54609e8b12",
+      "path": "images/2026-12-18/ed69effebc0b527e08de57cb48b7a926d1d3c0e491ff443941f86c853d1ec92a.png",
+      "original_name": "IMG_0736.png",
+      "mime_type": "image/png",
+      "size_bytes": 756737,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-active-listings-0736"
+      ],
+      "description": "العروض الثلاثة الفعلية بعد إعادة العرض"
     }
   ],
   "pending": [
