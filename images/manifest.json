@@ -925,6 +925,34 @@
         "dec17-afternoon-three-births-0718-0723"
       ],
       "description": "تقرير ابن ذهبية الصفر × الكايد 2342"
+    },
+    {
+      "sha256": "581fbc97aec963a825362ce15798e368a59407568dd6e48385be82867e1b4455",
+      "git_blob_sha": "e7cc213b7b72c1d4b138dd0bbf373a4e5814571c",
+      "path": "images/2026-12-17/581fbc97aec963a825362ce15798e368a59407568dd6e48385be82867e1b4455.png",
+      "original_name": "IMG_0724.png",
+      "mime_type": "image/png",
+      "size_bytes": 768430,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-listings-stock-0724-0725"
+      ],
+      "description": "العروض الخمسة الحالية"
+    },
+    {
+      "sha256": "994df2e6ce91ff57e45396f4f3f0f17d6fc843d983e9e8ea0ada48ccfc493add",
+      "git_blob_sha": "b1300f4ca2293179712738f15bc49d825869f05d",
+      "path": "images/2026-12-17/994df2e6ce91ff57e45396f4f3f0f17d6fc843d983e9e8ea0ada48ccfc493add.jpeg",
+      "original_name": "IMG_0725.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 263475,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-listings-stock-0724-0725"
+      ],
+      "description": "جرد المستودع والرصيد"
     }
   ],
   "pending": [
