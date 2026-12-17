@@ -491,6 +491,62 @@
         "dec17-four-births-0685-0692"
       ],
       "description": "بطاقة بنت نخبة الصفر 2337"
+    },
+    {
+      "sha256": "576aff05329e59089cbe51a82dceda27d4f1a159f84c65d02d42273714250211",
+      "git_blob_sha": "32d67f5fa37f44de3421970d4b99b3fbb69a20a5",
+      "path": "images/2026-12-17/576aff05329e59089cbe51a82dceda27d4f1a159f84c65d02d42273714250211.jpeg",
+      "original_name": "IMG_0694.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 185330,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stock-market-0693-0696"
+      ],
+      "description": "مزاينكو والأعلاف"
+    },
+    {
+      "sha256": "051842c8ed19eb0970484a8fbac7e23cfe92314d49dac039423ae56bdbd97f94",
+      "git_blob_sha": "5cb2d86ae551fe4adc660c8e4509b40d8636fda1",
+      "path": "images/2026-12-17/051842c8ed19eb0970484a8fbac7e23cfe92314d49dac039423ae56bdbd97f94.jpeg",
+      "original_name": "IMG_0695.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 195283,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stock-market-0693-0696"
+      ],
+      "description": "وزن والمقاولات"
+    },
+    {
+      "sha256": "e40aa268eadea5811cf914bceb2b3f3b89c5b15787f56535e65632d316421d0e",
+      "git_blob_sha": "5902daf3e446d2e9b8c760a580f76e184355ed1c",
+      "path": "images/2026-12-17/e40aa268eadea5811cf914bceb2b3f3b89c5b15787f56535e65632d316421d0e.jpeg",
+      "original_name": "IMG_0696.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 190030,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stock-market-0693-0696"
+      ],
+      "description": "المقاولات وحفر"
+    },
+    {
+      "sha256": "a7e1ef7e00de3eb69c6ce23ae645d42232725104a136f9b8fae375f9ae4900e7",
+      "git_blob_sha": "46ee5bc8daf6a89cc5d71d4012d37917513e271d",
+      "path": "images/2026-12-17/a7e1ef7e00de3eb69c6ce23ae645d42232725104a136f9b8fae375f9ae4900e7.jpeg",
+      "original_name": "IMG_0693.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 178743,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-stock-market-0693-0696"
+      ],
+      "description": "بت مزاين والمزارع"
     }
   ],
   "pending": [
