@@ -1023,6 +1023,20 @@
         "dec17-two-sales-0730"
       ],
       "description": "العروض الثلاثة بعد بيع سنام الوضح وابن مهيبة الوضح"
+    },
+    {
+      "sha256": "d99602251c4338e3d5b3e971858aa8f5319097c3211e88cf608fe0733e67a275",
+      "git_blob_sha": "94c4db7f62d9295f9039b5d55cf8bf2c924dc51b",
+      "path": "images/2026-12-17/d99602251c4338e3d5b3e971858aa8f5319097c3211e88cf608fe0733e67a275.png",
+      "original_name": "IMG_0731(1).png",
+      "mime_type": "image/png",
+      "size_bytes": 639383,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-okaz-aburashid-26292"
+      ],
+      "description": "عرض أبو راشد26292 وأبو فهيد157 في سوق عكاظ"
     }
   ],
   "pending": [
