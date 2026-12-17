@@ -729,6 +729,118 @@
         "dec17-afternoon-four-births-0702-0709"
       ],
       "description": "بطاقة بنت فخر المجد 2317"
+    },
+    {
+      "sha256": "0f1ffb98ce82e06c648c33d8dfe304761c407a17481a66b5d94b0f3d20e4a66b",
+      "git_blob_sha": "ae7cb8ffe4f3b83953ca66f3870bc68dd78ec565",
+      "path": "images/2026-12-17/0f1ffb98ce82e06c648c33d8dfe304761c407a17481a66b5d94b0f3d20e4a66b.png",
+      "original_name": "IMG_0711.png",
+      "mime_type": "image/png",
+      "size_bytes": 602329,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "بطاقة ابن شيخة الوضح 2316"
+    },
+    {
+      "sha256": "d9b855e33f756032f86081707a903a4ae66e136c65c82440a15f6a983f637a9e",
+      "git_blob_sha": "7cc0eb8d0c0ee45999e96e5a1422001dcdcbcc72",
+      "path": "images/2026-12-17/d9b855e33f756032f86081707a903a4ae66e136c65c82440a15f6a983f637a9e.png",
+      "original_name": "IMG_0710.png",
+      "mime_type": "image/png",
+      "size_bytes": 678865,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "تقرير ابن شيخة الوضح × سليل الوضح 2316"
+    },
+    {
+      "sha256": "fbf552369238b0f4967f6b1756dc729b81c58659cdc7d1b6e2ac5f9d1f00b521",
+      "git_blob_sha": "992ce8ad8f1173da44a7fb9dbe88c7c1a08fd565",
+      "path": "images/2026-12-17/fbf552369238b0f4967f6b1756dc729b81c58659cdc7d1b6e2ac5f9d1f00b521.png",
+      "original_name": "IMG_0713.png",
+      "mime_type": "image/png",
+      "size_bytes": 595305,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "بطاقة بنت النادرة 2322"
+    },
+    {
+      "sha256": "7b1fd0a5a843956092bb98932f4aa2097ebd6afa2eee8fe0479f831c16d42bef",
+      "git_blob_sha": "83b6ebc1ea922b8454f981638df48666b60268f2",
+      "path": "images/2026-12-17/7b1fd0a5a843956092bb98932f4aa2097ebd6afa2eee8fe0479f831c16d42bef.png",
+      "original_name": "IMG_0712.png",
+      "mime_type": "image/png",
+      "size_bytes": 670748,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "تقرير بنت النادرة × ابن جلاده 2322"
+    },
+    {
+      "sha256": "baf4b7dbbc2e0fb0e41a99231905db4045151289810291b592860e12dd203c84",
+      "git_blob_sha": "75c1b120d246a373b88766c5ee816e6d269db11f",
+      "path": "images/2026-12-17/baf4b7dbbc2e0fb0e41a99231905db4045151289810291b592860e12dd203c84.png",
+      "original_name": "IMG_0714.png",
+      "mime_type": "image/png",
+      "size_bytes": 662313,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "تقرير بنت خطامه × جمران 2338"
+    },
+    {
+      "sha256": "194347bef33f32d4c92521401fda62cc65720fb8436c747dfe9f3571cf583e89",
+      "git_blob_sha": "58f8d896f17a282dbbfd388f64b6f7b165c4ce17",
+      "path": "images/2026-12-17/194347bef33f32d4c92521401fda62cc65720fb8436c747dfe9f3571cf583e89.png",
+      "original_name": "IMG_0715.png",
+      "mime_type": "image/png",
+      "size_bytes": 592531,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "بطاقة بنت خطامه 2338"
+    },
+    {
+      "sha256": "d222ebfcea1395de3b2e0bc5950c48b7f2c74124dec471d86d187ee52675142c",
+      "git_blob_sha": "e02465f83c47fa489d14265d882480b4e4001343",
+      "path": "images/2026-12-17/d222ebfcea1395de3b2e0bc5950c48b7f2c74124dec471d86d187ee52675142c.png",
+      "original_name": "IMG_0716.png",
+      "mime_type": "image/png",
+      "size_bytes": 671319,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "تقرير ابن نخبة الصفر × الكايد 2330"
+    },
+    {
+      "sha256": "dbd19f7c17de1b1a52d731aacff43a9d30ef37e886c71496316ed8c5acb54406",
+      "git_blob_sha": "2d82d198146947dd154f389300c97ea4f21e67bf",
+      "path": "images/2026-12-17/dbd19f7c17de1b1a52d731aacff43a9d30ef37e886c71496316ed8c5acb54406.png",
+      "original_name": "IMG_0717.png",
+      "mime_type": "image/png",
+      "size_bytes": 601820,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-afternoon-four-births-0710-0717"
+      ],
+      "description": "بطاقة ابن نخبة الصفر 2330"
     }
   ],
   "pending": [
