@@ -589,6 +589,34 @@
         "dec17-market-opportunities-0698-0699"
       ],
       "description": "فرص تجارة الوضح"
+    },
+    {
+      "sha256": "4340df220159255cabfb71c5a2bf3967664441db8017c8451ef944e6fc4d47f1",
+      "git_blob_sha": "e282494aa784db09c6aa698ab75230b7e8b5ed70",
+      "path": "images/2026-12-17/4340df220159255cabfb71c5a2bf3967664441db8017c8451ef944e6fc4d47f1.jpeg",
+      "original_name": "IMG_0700.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 233852,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-white-females-market-0700-0701"
+      ],
+      "description": "سوق إناث الوضح"
+    },
+    {
+      "sha256": "28a0c2beb4552d17c3abf584397b6a960240454e1a5647048bcd3f966393bdcf",
+      "git_blob_sha": "e778b5e9f1a967dc8e6ab0e4ebc7a6f0b121e0a8",
+      "path": "images/2026-12-17/28a0c2beb4552d17c3abf584397b6a960240454e1a5647048bcd3f966393bdcf.jpeg",
+      "original_name": "IMG_0701.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 235762,
+      "date": "2026-12-17",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec17-white-females-market-0700-0701"
+      ],
+      "description": "سوق إناث الوضح"
     }
   ],
   "pending": [
