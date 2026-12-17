@@ -1065,6 +1065,20 @@
         "dec18-mission-win-0734"
       ],
       "description": "فوز مهمة زوج وضح وشعل وتجاوز هدف400 ألف"
+    },
+    {
+      "sha256": "add73e74de5e98e0dc1efa1739da544412ef29bd031849a07ebb650417731c2f",
+      "git_blob_sha": "54bf7b7ea6c63596afcceaefc48cf9c88829ea5e",
+      "path": "images/2026-12-18/add73e74de5e98e0dc1efa1739da544412ef29bd031849a07ebb650417731c2f.jpeg",
+      "original_name": "IMG_0732.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 185617,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-feeds-sale121-cars-listings-reset"
+      ],
+      "description": "صورة سابقة على بيع الأعلاف عند121؛ قيمة المحفظة5445 وربح720"
     }
   ],
   "pending": [
