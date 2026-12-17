@@ -1051,6 +1051,20 @@
         "dec18-market-female-yellow-0733"
       ],
       "description": "سوق إناث الصفر وتحديث الرصيد والعدد"
+    },
+    {
+      "sha256": "2261e315ec47681204c9395aad2583a91672ffe79123d59cec56e8950c22c6c9",
+      "git_blob_sha": "04b7895070859aebae4340c275ca8e8e472775ea",
+      "path": "images/2026-12-18/2261e315ec47681204c9395aad2583a91672ffe79123d59cec56e8950c22c6c9.jpeg",
+      "original_name": "IMG_0734.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 124485,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-mission-win-0734"
+      ],
+      "description": "فوز مهمة زوج وضح وشعل وتجاوز هدف400 ألف"
     }
   ],
   "pending": [
