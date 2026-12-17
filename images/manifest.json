@@ -1107,6 +1107,34 @@
         "dec18-active-listings-0736"
       ],
       "description": "العروض الثلاثة الفعلية بعد إعادة العرض"
+    },
+    {
+      "sha256": "b8a20f78152a70c2c82da717f73ddd35995fb397324379b35bc1897b268f923d",
+      "git_blob_sha": "679154961f4687e65a8cc2f7f5e901e4b0ba53d9",
+      "path": "images/2026-12-18/b8a20f78152a70c2c82da717f73ddd35995fb397324379b35bc1897b268f923d.jpeg",
+      "original_name": "IMG_0737.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 182748,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-stock-market-0737-0738"
+      ],
+      "description": "سوق الأسهم؛ رصيد 422680، 58 مطية، ذهب 480، المؤشر ضعيف"
+    },
+    {
+      "sha256": "9280fbadc7c6f05ab427a21ed24425b7b230371fe8ed5d5dae9e81f5791460df",
+      "git_blob_sha": "69ccf06644466778c82dfb2445369aa1b7e4822e",
+      "path": "images/2026-12-18/9280fbadc7c6f05ab427a21ed24425b7b230371fe8ed5d5dae9e81f5791460df.jpeg",
+      "original_name": "IMG_0738.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 189352,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-stock-market-0737-0738"
+      ],
+      "description": "سوق الأسهم؛ رصيد 422680، 58 مطية، ذهب 480، المؤشر ضعيف"
     }
   ],
   "pending": [
