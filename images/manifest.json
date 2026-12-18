@@ -1275,6 +1275,48 @@
         "dec18-sanea-listing-0748"
       ],
       "description": "عرض صانع المجد ومقارنة سوق الحمر وتأكيد عداد البيع 8/10"
+    },
+    {
+      "sha256": "f9c9dcc27d2ef37706a4cfb4edf8ae4239af4df10c7809864a27d9bf3b182e94",
+      "git_blob_sha": "de4540543b9ecbc0be0277910088682ef914824f",
+      "path": "images/2026-12-18/f9c9dcc27d2ef37706a4cfb4edf8ae4239af4df10c7809864a27d9bf3b182e94.png",
+      "original_name": "IMG_0749.png",
+      "mime_type": "image/png",
+      "size_bytes": 632090,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-okaz-five-offers-0749-0751"
+      ],
+      "description": "سوق عكاظ — العروض الخمسة والجرد قبل التسليم"
+    },
+    {
+      "sha256": "8062ac9c8bab343c22f9aa4dfccb110c98bf90f4bddbae647c86374a23f8327b",
+      "git_blob_sha": "a309b395665f6f2af855bddc15195bcb35c42f8e",
+      "path": "images/2026-12-18/8062ac9c8bab343c22f9aa4dfccb110c98bf90f4bddbae647c86374a23f8327b.png",
+      "original_name": "IMG_0751.png",
+      "mime_type": "image/png",
+      "size_bytes": 634467,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-okaz-five-offers-0749-0751"
+      ],
+      "description": "سوق عكاظ — العروض الخمسة والجرد قبل التسليم"
+    },
+    {
+      "sha256": "e632f05ee7efa5c5bb15ddc8cc73f7e65e68c4de18453d00bced33931c61ba3e",
+      "git_blob_sha": "e92994b40b5b7d34764aa8778d2af3ed31140da7",
+      "path": "images/2026-12-18/e632f05ee7efa5c5bb15ddc8cc73f7e65e68c4de18453d00bced33931c61ba3e.png",
+      "original_name": "IMG_0750.png",
+      "mime_type": "image/png",
+      "size_bytes": 654494,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-okaz-five-offers-0749-0751"
+      ],
+      "description": "سوق عكاظ — العروض الخمسة والجرد قبل التسليم"
     }
   ],
   "pending": [
