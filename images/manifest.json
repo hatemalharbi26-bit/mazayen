@@ -1373,6 +1373,20 @@
         "dec18-cars-resent-okaz-0755"
       ],
       "description": "عروض عكاظ بعد إعادة إرسال السيارتين"
+    },
+    {
+      "sha256": "08b73f3fd191bb2d266341941ec8152d97aacd2d821f23804115793c8069a441",
+      "git_blob_sha": "b1d6adda0e7595b04b2fda16816dd88eeb52a442",
+      "path": "images/2026-12-18/08b73f3fd191bb2d266341941ec8152d97aacd2d821f23804115793c8069a441.png",
+      "original_name": "IMG_0756.png",
+      "mime_type": "image/png",
+      "size_bytes": 595450,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-missed-wadh-2379-0756"
+      ],
+      "description": "فرصة سوق فاتت: ذكر وضح2379 بسعر1052"
     }
   ],
   "pending": [
