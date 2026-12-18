@@ -1135,6 +1135,20 @@
         "dec18-stock-market-0737-0738"
       ],
       "description": "سوق الأسهم؛ رصيد 422680، 58 مطية، ذهب 480، المؤشر ضعيف"
+    },
+    {
+      "sha256": "379ae7af0ea5c09e819d3803e37e24bfbf1a5264e746964e89303518db7c607f",
+      "git_blob_sha": "4803dddcb9005f22bef7dfa587ecf9c9bf29ccfd",
+      "path": "images/2026-12-18/379ae7af0ea5c09e819d3803e37e24bfbf1a5264e746964e89303518db7c607f.jpeg",
+      "original_name": "IMG_0739.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 259463,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-cars-return-two-sales-0739"
+      ],
+      "description": "جرد الموارد بعد عودة السيارات وبيع مطيتين؛ رصيد423130 وعدد55 وذهب480"
     }
   ],
   "pending": [
