@@ -1443,6 +1443,20 @@
         "dec18-red-market-0758-0760"
       ],
       "description": "سوق الحمر وعروض مرتفعة وتأكيد عداد البيع 9/10"
+    },
+    {
+      "sha256": "4441efdf21536cb8b48255e114137b06d3034d87036ea7950557a017979cebba",
+      "git_blob_sha": "26d345dd41d5c2f8a4b54b716e3995a2b2e89af3",
+      "path": "images/2026-12-18/4441efdf21536cb8b48255e114137b06d3034d87036ea7950557a017979cebba.jpeg",
+      "original_name": "IMG_0761.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 236357,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-yellow-market-0761"
+      ],
+      "description": "سوق الصفر وفرصة 2373 نقطة بسعر1000"
     }
   ],
   "pending": [
