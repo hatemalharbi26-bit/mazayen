@@ -1457,6 +1457,20 @@
         "dec18-yellow-market-0761"
       ],
       "description": "سوق الصفر وفرصة 2373 نقطة بسعر1000"
+    },
+    {
+      "sha256": "e221de88a429ad458214ba02e970ae77a1d34f1e24a7b7558b8355084004995f",
+      "git_blob_sha": "2dc2d2f422c0b1908f38beace5053be050a9102a",
+      "path": "images/2026-12-18/e221de88a429ad458214ba02e970ae77a1d34f1e24a7b7558b8355084004995f.png",
+      "original_name": "IMG_0762.png",
+      "mime_type": "image/png",
+      "size_bytes": 592525,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-two-yellow-purchases-0762"
+      ],
+      "description": "شراء ذكر صفر2389 بسعر1000 مع المطية السابقة2373"
     }
   ],
   "pending": [
