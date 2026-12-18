@@ -1471,6 +1471,20 @@
         "dec18-two-yellow-purchases-0762"
       ],
       "description": "شراء ذكر صفر2389 بسعر1000 مع المطية السابقة2373"
+    },
+    {
+      "sha256": "1a51edf427c97a9fc2546922025e72bdd59d36faa74aaf5ce60aa96bac8ccb85",
+      "git_blob_sha": "71e575af99ab8c4794911ef81e83d7a075a2d608",
+      "path": "images/2026-12-18/1a51edf427c97a9fc2546922025e72bdd59d36faa74aaf5ce60aa96bac8ccb85.png",
+      "original_name": "IMG_0763.png",
+      "mime_type": "image/png",
+      "size_bytes": 546259,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-age-boosters-0763"
+      ],
+      "description": "وصف مسرعات العمر ومخزونها قبل الاستخدام"
     }
   ],
   "pending": [
