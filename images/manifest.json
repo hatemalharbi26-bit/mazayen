@@ -1387,6 +1387,20 @@
         "dec18-missed-wadh-2379-0756"
       ],
       "description": "فرصة سوق فاتت: ذكر وضح2379 بسعر1052"
+    },
+    {
+      "sha256": "95f683faac6a6f8e25ae271714e5c43a0d5b1d318b05fa77fdd70493e38dc49a",
+      "git_blob_sha": "6329f33bf378bd4b05b79f53c6c55c5b8a861980",
+      "path": "images/2026-12-18/95f683faac6a6f8e25ae271714e5c43a0d5b1d318b05fa77fdd70493e38dc49a.jpeg",
+      "original_name": "IMG_0757.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 258859,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-sanea-return-cars-0757"
+      ],
+      "description": "عودة صانع المجد دون بيع وعودة السيارتين وتأكيد الرصيد501234"
     }
   ],
   "pending": [
