@@ -1149,6 +1149,34 @@
         "dec18-cars-return-two-sales-0739"
       ],
       "description": "جرد الموارد بعد عودة السيارات وبيع مطيتين؛ رصيد423130 وعدد55 وذهب480"
+    },
+    {
+      "sha256": "3aff0a947d97ea10c8e36e7311a31a7a48a77bc76e829b59400abbd1734121cb",
+      "git_blob_sha": "79e400cc6bb429749bcff4c1669f26d6aeeb9cba",
+      "path": "images/2026-12-18/3aff0a947d97ea10c8e36e7311a31a7a48a77bc76e829b59400abbd1734121cb.jpeg",
+      "original_name": "IMG_0740.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 188094,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-stocks-0740-0741"
+      ],
+      "description": "سوق الأسهم بعد عودة السيارات؛ المقاولات258 وقيمة المحفظة10320، النقد423130"
+    },
+    {
+      "sha256": "87be08c9385b72d91304c0c6952689604a10bd4589e16aedf43c6f1fbd8e4115",
+      "git_blob_sha": "707c7474ab616efe9d0e4546d890e155c5329fd0",
+      "path": "images/2026-12-18/87be08c9385b72d91304c0c6952689604a10bd4589e16aedf43c6f1fbd8e4115.jpeg",
+      "original_name": "IMG_0741.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 183428,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-stocks-0740-0741"
+      ],
+      "description": "سوق الأسهم بعد عودة السيارات؛ المقاولات258 وقيمة المحفظة10320، النقد423130"
     }
   ],
   "pending": [
