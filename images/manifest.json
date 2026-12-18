@@ -1401,6 +1401,48 @@
         "dec18-sanea-return-cars-0757"
       ],
       "description": "عودة صانع المجد دون بيع وعودة السيارتين وتأكيد الرصيد501234"
+    },
+    {
+      "sha256": "638c87b06b37d41e9385acff1269a3bb317cd13f89bb4679b0a2ad376007417c",
+      "git_blob_sha": "8ff8dd57919bb44d7af2250ae2edbc85f8eb213b",
+      "path": "images/2026-12-18/638c87b06b37d41e9385acff1269a3bb317cd13f89bb4679b0a2ad376007417c.jpeg",
+      "original_name": "IMG_0760.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241100,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-red-market-0758-0760"
+      ],
+      "description": "سوق الحمر وعروض مرتفعة وتأكيد عداد البيع 9/10"
+    },
+    {
+      "sha256": "298fe2d1610ad9efe00aad798569feea4b1043fe8fadf6d90e03e688d620b611",
+      "git_blob_sha": "919a9ef5f94c1b10212eba05ee624a92493bfb86",
+      "path": "images/2026-12-18/298fe2d1610ad9efe00aad798569feea4b1043fe8fadf6d90e03e688d620b611.jpeg",
+      "original_name": "IMG_0758.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 234610,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-red-market-0758-0760"
+      ],
+      "description": "سوق الحمر وعروض مرتفعة وتأكيد عداد البيع 9/10"
+    },
+    {
+      "sha256": "fec2e6182a1848021dda7c5e6b9efe880b404b5dd1da71410f3a4e577a59b01f",
+      "git_blob_sha": "b2b650bb7dbfcee08932c43fb00a4bc852deba45",
+      "path": "images/2026-12-18/fec2e6182a1848021dda7c5e6b9efe880b404b5dd1da71410f3a4e577a59b01f.jpeg",
+      "original_name": "IMG_0759.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 235628,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-red-market-0758-0760"
+      ],
+      "description": "سوق الحمر وعروض مرتفعة وتأكيد عداد البيع 9/10"
     }
   ],
   "pending": [
