@@ -1261,6 +1261,20 @@
         "dec18-sales-contracting-resources-0745-0747"
       ],
       "description": "العرض المتبقي ذكر الوضح 2335"
+    },
+    {
+      "sha256": "88aafd0852f3518a46921328fb9374c8c9a994bd34faa4c07ebd6f13e8d85e6b",
+      "git_blob_sha": "53affbda636b78eaf1311072e3e24aaa8915c4ef",
+      "path": "images/2026-12-18/88aafd0852f3518a46921328fb9374c8c9a994bd34faa4c07ebd6f13e8d85e6b.jpeg",
+      "original_name": "IMG_0748.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241415,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-sanea-listing-0748"
+      ],
+      "description": "عرض صانع المجد ومقارنة سوق الحمر وتأكيد عداد البيع 8/10"
     }
   ],
   "pending": [
