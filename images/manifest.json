@@ -1205,6 +1205,20 @@
         "dec18-five-listings-0742-0743"
       ],
       "description": "تأكيد العروض الخمسة ورفع أسعار الحمر"
+    },
+    {
+      "sha256": "9f2463141997bf1703f4b888a99a39740c48fe5fe82a6809179a94c884ba15cd",
+      "git_blob_sha": "9d2ee679f9cb1da5c8126da41fe9664d9dd09c96",
+      "path": "images/2026-12-18/9f2463141997bf1703f4b888a99a39740c48fe5fe82a6809179a94c884ba15cd.png",
+      "original_name": "IMG_0744.png",
+      "mime_type": "image/png",
+      "size_bytes": 742272,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-two-sales-0744"
+      ],
+      "description": "العروض الثلاثة المتبقية بعد بيع ابن رفعة المجد وابن شيخة الوضح"
     }
   ],
   "pending": [
