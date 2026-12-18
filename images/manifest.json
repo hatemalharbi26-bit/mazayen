@@ -1219,6 +1219,48 @@
         "dec18-two-sales-0744"
       ],
       "description": "العروض الثلاثة المتبقية بعد بيع ابن رفعة المجد وابن شيخة الوضح"
+    },
+    {
+      "sha256": "769d60f27373f28f835111af3e0f52539ea532aa3f8a2dd75a4c1fc5c38a5758",
+      "git_blob_sha": "335d3027ad3d8796335842641de658a2ea61a943",
+      "path": "images/2026-12-18/769d60f27373f28f835111af3e0f52539ea532aa3f8a2dd75a4c1fc5c38a5758.jpeg",
+      "original_name": "IMG_0747.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 263788,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-sales-contracting-resources-0745-0747"
+      ],
+      "description": "الرصيد والجرد بعد عودة السيارات"
+    },
+    {
+      "sha256": "bfa77a61819e94a910a6b1505b517fc3b82b3dfe89d3a6f1a7a3dee9de630ccd",
+      "git_blob_sha": "58d518e9b2e127a131719a2e53c394ce6284974f",
+      "path": "images/2026-12-18/bfa77a61819e94a910a6b1505b517fc3b82b3dfe89d3a6f1a7a3dee9de630ccd.png",
+      "original_name": "IMG_0745.png",
+      "mime_type": "image/png",
+      "size_bytes": 473122,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-sales-contracting-resources-0745-0747"
+      ],
+      "description": "تأكيد بيع 40 سهم مقاولات عند269"
+    },
+    {
+      "sha256": "092f1eacc45c306b505863a5779eeff7a2e3a0ea6681cedd002c8232bd283658",
+      "git_blob_sha": "57e9a4d4b627bf63824e71dbd2e19c5a0a25967c",
+      "path": "images/2026-12-18/092f1eacc45c306b505863a5779eeff7a2e3a0ea6681cedd002c8232bd283658.png",
+      "original_name": "IMG_0746.png",
+      "mime_type": "image/png",
+      "size_bytes": 722525,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-sales-contracting-resources-0745-0747"
+      ],
+      "description": "العرض المتبقي ذكر الوضح 2335"
     }
   ],
   "pending": [
