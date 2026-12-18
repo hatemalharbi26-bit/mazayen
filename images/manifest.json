@@ -1331,6 +1331,34 @@
         "dec18-okaz-accepted-and-new-0752"
       ],
       "description": "تأكيد تسليم عروض عكاظ السابقة وظهور عروض جديدة"
+    },
+    {
+      "sha256": "38d15f87296ef2f9e3c8f91b902cde0e9f8f7189108ab96c8f2a95d73866d8a8",
+      "git_blob_sha": "43784990bf5b41acf93d6d3de0dd118db8932acc",
+      "path": "images/2026-12-18/38d15f87296ef2f9e3c8f91b902cde0e9f8f7189108ab96c8f2a95d73866d8a8.jpeg",
+      "original_name": "IMG_0753.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 176406,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-wadh-sale-cars-return-0753-0754"
+      ],
+      "description": "عودة السيارتين وجرد المستودع وإشعار بيع جمل بصافي2850"
+    },
+    {
+      "sha256": "17d21ac7667b64bc1a2be021a33c2a18d46e47ba6fb681f421348daec8ae8b96",
+      "git_blob_sha": "ec4d9d26004783991b27d241c2f61974f03a99aa",
+      "path": "images/2026-12-18/17d21ac7667b64bc1a2be021a33c2a18d46e47ba6fb681f421348daec8ae8b96.jpeg",
+      "original_name": "IMG_0754.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 260748,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-wadh-sale-cars-return-0753-0754"
+      ],
+      "description": "عودة السيارتين وجرد المستودع وإشعار بيع جمل بصافي2850"
     }
   ],
   "pending": [
