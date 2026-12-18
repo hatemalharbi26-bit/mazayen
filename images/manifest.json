@@ -1317,6 +1317,20 @@
         "dec18-okaz-five-offers-0749-0751"
       ],
       "description": "سوق عكاظ — العروض الخمسة والجرد قبل التسليم"
+    },
+    {
+      "sha256": "9081f9d2d08657aff734f0c402b01fc9c2987ed0adca0131f1291a416d660ae2",
+      "git_blob_sha": "0fd581f50d6c193db4d5ff4abe32d53be719ce53",
+      "path": "images/2026-12-18/9081f9d2d08657aff734f0c402b01fc9c2987ed0adca0131f1291a416d660ae2.png",
+      "original_name": "IMG_0752.png",
+      "mime_type": "image/png",
+      "size_bytes": 660964,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-okaz-accepted-and-new-0752"
+      ],
+      "description": "تأكيد تسليم عروض عكاظ السابقة وظهور عروض جديدة"
     }
   ],
   "pending": [
