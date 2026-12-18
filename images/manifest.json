@@ -1177,6 +1177,34 @@
         "dec18-stocks-0740-0741"
       ],
       "description": "سوق الأسهم بعد عودة السيارات؛ المقاولات258 وقيمة المحفظة10320، النقد423130"
+    },
+    {
+      "sha256": "0bcbbb7939f4bf9af4892310a22398df9b531b870b10a595dff0bbf35e6d092a",
+      "git_blob_sha": "3f3b477d35f90cfe22954d33248eef4c5225d073",
+      "path": "images/2026-12-18/0bcbbb7939f4bf9af4892310a22398df9b531b870b10a595dff0bbf35e6d092a.png",
+      "original_name": "IMG_0743.png",
+      "mime_type": "image/png",
+      "size_bytes": 732309,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-five-listings-0742-0743"
+      ],
+      "description": "تأكيد العروض الخمسة ورفع أسعار الحمر"
+    },
+    {
+      "sha256": "858e53114abba59ea21239fd548fa3a62e6fd68927c99973f35c11bdc89ba641",
+      "git_blob_sha": "77923679a588932bfd90965cda55fa33e2428ad9",
+      "path": "images/2026-12-18/858e53114abba59ea21239fd548fa3a62e6fd68927c99973f35c11bdc89ba641.png",
+      "original_name": "IMG_0742.png",
+      "mime_type": "image/png",
+      "size_bytes": 729406,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-five-listings-0742-0743"
+      ],
+      "description": "تأكيد العروض الخمسة ورفع أسعار الحمر"
     }
   ],
   "pending": [
