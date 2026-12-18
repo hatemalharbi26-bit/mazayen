@@ -1359,6 +1359,20 @@
         "dec18-wadh-sale-cars-return-0753-0754"
       ],
       "description": "عودة السيارتين وجرد المستودع وإشعار بيع جمل بصافي2850"
+    },
+    {
+      "sha256": "557d6febe85a7667f67d8fb0e4eadd2ec7eacc0372ef7f920b6467022e2a91de",
+      "git_blob_sha": "1ed96af5da9a56a1a09d16b806b435cd605052cd",
+      "path": "images/2026-12-18/557d6febe85a7667f67d8fb0e4eadd2ec7eacc0372ef7f920b6467022e2a91de.png",
+      "original_name": "IMG_0755.png",
+      "mime_type": "image/png",
+      "size_bytes": 645806,
+      "date": "2026-12-18",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec18-cars-resent-okaz-0755"
+      ],
+      "description": "عروض عكاظ بعد إعادة إرسال السيارتين"
     }
   ],
   "pending": [
