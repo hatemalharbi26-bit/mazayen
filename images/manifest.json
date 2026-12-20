@@ -1611,6 +1611,20 @@
         "dec20-yellow2395-offer-0774"
       ],
       "description": "فرصة شراء ذكر صفر2395 بسعر2000"
+    },
+    {
+      "sha256": "58dce6458410d6debf9e3bf5d6737f3e491067e73f3fe648b6369a5eed770f16",
+      "git_blob_sha": "4dc8e37e1d01edac18f90bb8266704b234a296eb",
+      "path": "images/2026-12-20/58dce6458410d6debf9e3bf5d6737f3e491067e73f3fe648b6369a5eed770f16.png",
+      "original_name": "IMG_0775.png",
+      "mime_type": "image/png",
+      "size_bytes": 601418,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-yellow2395-purchased-female2380-offer"
+      ],
+      "description": "فرصة أنثى صفر2380 بسعر3000 بعد تأكيد شراء ذكر2395"
     }
   ],
   "pending": [
