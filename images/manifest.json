@@ -1541,6 +1541,34 @@
         "dec20-inventory-cars-0769"
       ],
       "description": "جرد المستودع والرصيد والقطيع بعد تحديث 20 ديسمبر وإرسال السيارات"
+    },
+    {
+      "sha256": "e126809011d69fec6afadf739af0b89f66b09d489cb44a88040cd80554c77fa7",
+      "git_blob_sha": "a11ec247390d572d1174a32c12c0b676ee53f6c9",
+      "path": "images/2026-12-20/e126809011d69fec6afadf739af0b89f66b09d489cb44a88040cd80554c77fa7.jpeg",
+      "original_name": "IMG_0771.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 182744,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-stocks-0770-0771"
+      ],
+      "description": "سوق الأسهم ومحفظة 3 شركات في 20 ديسمبر"
+    },
+    {
+      "sha256": "1c0f5ff22d664ab58bac92e403c99c2e4466a3c0a49ddb563efc2697ef8a9231",
+      "git_blob_sha": "123dcaeb37343034678f6d6dc2ed720438430d81",
+      "path": "images/2026-12-20/1c0f5ff22d664ab58bac92e403c99c2e4466a3c0a49ddb563efc2697ef8a9231.jpeg",
+      "original_name": "IMG_0770.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 192035,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-stocks-0770-0771"
+      ],
+      "description": "سوق الأسهم ومحفظة 3 شركات في 20 ديسمبر"
     }
   ],
   "pending": [
