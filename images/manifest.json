@@ -1625,6 +1625,20 @@
         "dec20-yellow2395-purchased-female2380-offer"
       ],
       "description": "فرصة أنثى صفر2380 بسعر3000 بعد تأكيد شراء ذكر2395"
+    },
+    {
+      "sha256": "8303eefe38b95d1cedfc74763e16806424b896a948a56253904b6a34bdb3c71e",
+      "git_blob_sha": "adf6f458cb13359605cc6684ee8b8e603c675ac9",
+      "path": "images/2026-12-20/8303eefe38b95d1cedfc74763e16806424b896a948a56253904b6a34bdb3c71e.jpeg",
+      "original_name": "IMG_0776.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 250319,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-sattam-listing-red-market-0776"
+      ],
+      "description": "تأكيد عرض سطام المجد وسوق فحول الحمر البالغة"
     }
   ],
   "pending": [
