@@ -1569,6 +1569,34 @@
         "dec20-stocks-0770-0771"
       ],
       "description": "سوق الأسهم ومحفظة 3 شركات في 20 ديسمبر"
+    },
+    {
+      "sha256": "5e1114f1a8274b283f2a0bde40ee7d29d27f816ef26e8284e210f20c3d5cf52e",
+      "git_blob_sha": "c862e81aa00543ab0c2fd5cd6f64b91161533ff9",
+      "path": "images/2026-12-20/5e1114f1a8274b283f2a0bde40ee7d29d27f816ef26e8284e210f20c3d5cf52e.jpeg",
+      "original_name": "IMG_0773.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 187193,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-tent6-pens-0772-0773"
+      ],
+      "description": "متطلبات ترقية الخيمة إلى6 وأسعار الشبوك"
+    },
+    {
+      "sha256": "eb26b47af89d9724c6312ac79c122dae9393170c92ae0fbe2b3602caa0d64ffd",
+      "git_blob_sha": "09e84872afefd5f9e36b55c45ba4e442a546af5a",
+      "path": "images/2026-12-20/eb26b47af89d9724c6312ac79c122dae9393170c92ae0fbe2b3602caa0d64ffd.png",
+      "original_name": "IMG_0772.png",
+      "mime_type": "image/png",
+      "size_bytes": 722578,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-tent6-pens-0772-0773"
+      ],
+      "description": "متطلبات ترقية الخيمة إلى6 وأسعار الشبوك"
     }
   ],
   "pending": [
