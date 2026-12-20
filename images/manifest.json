@@ -1695,6 +1695,20 @@
         "dec20-elite-first-birth-2387-0779-0780"
       ],
       "description": "تقرير وبطاقة أول مولودة لمشروع النخبة: بنت2395×2380 بنقاط2387"
+    },
+    {
+      "sha256": "51f2321147b2536ff7fb61bbe3fdc266b671604c1046804248611d28e88a1e24",
+      "git_blob_sha": "2eb9009d8540bb8f14ba6825c60e6e7c0307cbf7",
+      "path": "images/2026-12-20/51f2321147b2536ff7fb61bbe3fdc266b671604c1046804248611d28e88a1e24.png",
+      "original_name": "IMG_0781.png",
+      "mime_type": "image/png",
+      "size_bytes": 739037,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-three-female-listings-0781"
+      ],
+      "description": "ثلاثة عروض بيع مؤكدة: أصيلة المجد ودرة ومها الوضح"
     }
   ],
   "pending": [
