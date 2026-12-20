@@ -1639,6 +1639,20 @@
         "dec20-sattam-listing-red-market-0776"
       ],
       "description": "تأكيد عرض سطام المجد وسوق فحول الحمر البالغة"
+    },
+    {
+      "sha256": "1f2e2ee33cdf2fcb9aca56be6dc2ad029ccded22b9408a7431c9f1a4066f0794",
+      "git_blob_sha": "48b967d20ff543e206b48a7b36a8a9b71d431999",
+      "path": "images/2026-12-20/1f2e2ee33cdf2fcb9aca56be6dc2ad029ccded22b9408a7431c9f1a4066f0794.png",
+      "original_name": "IMG_0777.png",
+      "mime_type": "image/png",
+      "size_bytes": 145108,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-female2380-pedigree-0777"
+      ],
+      "description": "شجرة نسب أنثى الصفر2380 وفق سياق المالك"
     }
   ],
   "pending": [
