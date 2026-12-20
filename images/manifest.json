@@ -1527,6 +1527,20 @@
         "dec20-reported-three-purchases-0765-0768"
       ],
       "description": "بطاقات ثلاث مطايا أكد المالك شراءها ضمن تحديث 20 ديسمبر"
+    },
+    {
+      "sha256": "18b1107bd3838ce2071049c120a1b987ca086d4858d21bd6a6529185e278ce58",
+      "git_blob_sha": "a4108fbf1224f6d5df9378e78683320690d62941",
+      "path": "images/2026-12-20/18b1107bd3838ce2071049c120a1b987ca086d4858d21bd6a6529185e278ce58.jpeg",
+      "original_name": "IMG_0769.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 273082,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-inventory-cars-0769"
+      ],
+      "description": "جرد المستودع والرصيد والقطيع بعد تحديث 20 ديسمبر وإرسال السيارات"
     }
   ],
   "pending": [
