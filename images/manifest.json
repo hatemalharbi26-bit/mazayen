@@ -1485,6 +1485,48 @@
         "dec18-age-boosters-0763"
       ],
       "description": "وصف مسرعات العمر ومخزونها قبل الاستخدام"
+    },
+    {
+      "sha256": "a7f9e2d72dbfeb27008dc3d6416970eb712cb6500579ec4136c0c7888fe594d2",
+      "git_blob_sha": "d446f79e8bd9e428dbf94d2a9f3686a98ccb04c5",
+      "path": "images/2026-12-20/a7f9e2d72dbfeb27008dc3d6416970eb712cb6500579ec4136c0c7888fe594d2.png",
+      "original_name": "IMG_0766.png",
+      "mime_type": "image/png",
+      "size_bytes": 598284,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض، وقت الشراء الفعلي غير محدد",
+      "event_ids": [
+        "dec20-reported-three-purchases-0765-0768"
+      ],
+      "description": "بطاقات ثلاث مطايا أكد المالك شراءها ضمن تحديث 20 ديسمبر"
+    },
+    {
+      "sha256": "594955040a6fcf30f620969fe74e6c1e490f44c7165af425bbc96dbcc64376c2",
+      "git_blob_sha": "f7115ed86d92860bf35b358a299912912c759b34",
+      "path": "images/2026-12-20/594955040a6fcf30f620969fe74e6c1e490f44c7165af425bbc96dbcc64376c2.png",
+      "original_name": "IMG_0768.png",
+      "mime_type": "image/png",
+      "size_bytes": 593599,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض، وقت الشراء الفعلي غير محدد",
+      "event_ids": [
+        "dec20-reported-three-purchases-0765-0768"
+      ],
+      "description": "بطاقات ثلاث مطايا أكد المالك شراءها ضمن تحديث 20 ديسمبر"
+    },
+    {
+      "sha256": "8d7f06951287b4b729014366ab620df7948df1489748a21dfc75a8a4d78c42ab",
+      "git_blob_sha": "8ae8651d0ce1c36b408c50141d5b1aeb88033b22",
+      "path": "images/2026-12-20/8d7f06951287b4b729014366ab620df7948df1489748a21dfc75a8a4d78c42ab.png",
+      "original_name": "IMG_0765.png",
+      "mime_type": "image/png",
+      "size_bytes": 591822,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض، وقت الشراء الفعلي غير محدد",
+      "event_ids": [
+        "dec20-reported-three-purchases-0765-0768"
+      ],
+      "description": "بطاقات ثلاث مطايا أكد المالك شراءها ضمن تحديث 20 ديسمبر"
     }
   ],
   "pending": [
