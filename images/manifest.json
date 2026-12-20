@@ -1653,6 +1653,20 @@
         "dec20-female2380-pedigree-0777"
       ],
       "description": "شجرة نسب أنثى الصفر2380 وفق سياق المالك"
+    },
+    {
+      "sha256": "7a0fbe39a2f78c13dd6deebe1a9232e054de14e03d1dd8fd9419a37aef1397ef",
+      "git_blob_sha": "022052d734748eccaa810327c3cf328e16fe6ba0",
+      "path": "images/2026-12-20/7a0fbe39a2f78c13dd6deebe1a9232e054de14e03d1dd8fd9419a37aef1397ef.png",
+      "original_name": "IMG_0778.png",
+      "mime_type": "image/png",
+      "size_bytes": 142661,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-male2395-pedigree-comparison-0778"
+      ],
+      "description": "شجرة نسب ذكر الصفر2395 ومقارنة نسب أنثى2380"
     }
   ],
   "pending": [
