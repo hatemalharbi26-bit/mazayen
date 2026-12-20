@@ -1597,6 +1597,20 @@
         "dec20-tent6-pens-0772-0773"
       ],
       "description": "متطلبات ترقية الخيمة إلى6 وأسعار الشبوك"
+    },
+    {
+      "sha256": "1e5b3c5cbf9e78ba6ba46d3642d6863a712cdbd7cae2894ade095553c43bad56",
+      "git_blob_sha": "0ea67d83fdda49e94f2a57812cc3cbf7afa5f8a9",
+      "path": "images/2026-12-20/1e5b3c5cbf9e78ba6ba46d3642d6863a712cdbd7cae2894ade095553c43bad56.png",
+      "original_name": "IMG_0774.png",
+      "mime_type": "image/png",
+      "size_bytes": 595031,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-yellow2395-offer-0774"
+      ],
+      "description": "فرصة شراء ذكر صفر2395 بسعر2000"
     }
   ],
   "pending": [
