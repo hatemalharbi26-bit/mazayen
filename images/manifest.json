@@ -1667,6 +1667,34 @@
         "dec20-male2395-pedigree-comparison-0778"
       ],
       "description": "شجرة نسب ذكر الصفر2395 ومقارنة نسب أنثى2380"
+    },
+    {
+      "sha256": "ee7af4fbb3d12a4bde99764f295ee65ecd7edfeedfcf4d00b69d5319b262e609",
+      "git_blob_sha": "1b61f356da502d83f2b544b0a32a41460b2dcefb",
+      "path": "images/2026-12-20/ee7af4fbb3d12a4bde99764f295ee65ecd7edfeedfcf4d00b69d5319b262e609.png",
+      "original_name": "IMG_0780.png",
+      "mime_type": "image/png",
+      "size_bytes": 688064,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-elite-first-birth-2387-0779-0780"
+      ],
+      "description": "تقرير وبطاقة أول مولودة لمشروع النخبة: بنت2395×2380 بنقاط2387"
+    },
+    {
+      "sha256": "91f0740a03db1355f73a33001b68bdbed2807c315df39a66ec010be3ce48449e",
+      "git_blob_sha": "952a710e4db983b482dbe376c3c3dc394db79cad",
+      "path": "images/2026-12-20/91f0740a03db1355f73a33001b68bdbed2807c315df39a66ec010be3ce48449e.png",
+      "original_name": "IMG_0779.png",
+      "mime_type": "image/png",
+      "size_bytes": 913888,
+      "date": "2026-12-20",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec20-elite-first-birth-2387-0779-0780"
+      ],
+      "description": "تقرير وبطاقة أول مولودة لمشروع النخبة: بنت2395×2380 بنقاط2387"
     }
   ],
   "pending": [
