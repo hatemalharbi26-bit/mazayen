@@ -1709,6 +1709,20 @@
         "dec20-three-female-listings-0781"
       ],
       "description": "ثلاثة عروض بيع مؤكدة: أصيلة المجد ودرة ومها الوضح"
+    },
+    {
+      "sha256": "0be2cf34cec3e94eaf0b70f22e68b7da3c809cefd4d6b008408e1b2281085f6c",
+      "git_blob_sha": "6bbb227a1b2df8a08585e116651cae52d557d16e",
+      "path": "images/2026-12-21/0be2cf34cec3e94eaf0b70f22e68b7da3c809cefd4d6b008408e1b2281085f6c.png",
+      "original_name": "IMG_0842.png",
+      "mime_type": "image/png",
+      "size_bytes": 597495,
+      "date": "2026-12-21",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec21-sati-0842"
+      ],
+      "description": "عرض صاطي ذكر وضح2393/4/1.20 عمر3 بسعر2550"
     }
   ],
   "pending": [
