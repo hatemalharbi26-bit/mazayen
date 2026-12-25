@@ -1891,6 +1891,147 @@
         "dec25-herd-audit-0868-0879"
       ],
       "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "original_name": "IMG_0880.png",
+      "size_bytes": 911546,
+      "sha256": "58d2ceec8df8cd08f208c950a1f0b1f300914485844d13edfe3f2da218a177b8",
+      "git_blob_sha": "74e0394e78443eef2518b3505e73666e3d204734",
+      "path": "images/2026-12-25/58d2ceec8df8cd08f208c950a1f0b1f300914485844d13edfe3f2da218a177b8.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-first-two-births-2375-2372"
+      ],
+      "description": "من صور بكرَتي الصفر 2375 و2372"
+    },
+    {
+      "original_name": "IMG_0882.png",
+      "size_bytes": 690012,
+      "sha256": "c27cbdfc7ae6e2d10cb2ca7eabaf96945ab80fae48a4ad055036955cf7b0dfa7",
+      "git_blob_sha": "b2ba673d781be5b66b29f9db8914c575d24ddf3c",
+      "path": "images/2026-12-25/c27cbdfc7ae6e2d10cb2ca7eabaf96945ab80fae48a4ad055036955cf7b0dfa7.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-first-two-births-2375-2372"
+      ],
+      "description": "من صور بكرَتي الصفر 2375 و2372"
+    },
+    {
+      "original_name": "IMG_0883.png",
+      "size_bytes": 901372,
+      "sha256": "3be714ef532af337bf76bcdf1ae281c1e122cb27298c486847277cb3d25cba9d",
+      "git_blob_sha": "81ba5e7b8394177bbe33a35a91173363838e47ad",
+      "path": "images/2026-12-25/3be714ef532af337bf76bcdf1ae281c1e122cb27298c486847277cb3d25cba9d.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-first-two-births-2375-2372"
+      ],
+      "description": "من صور بكرَتي الصفر 2375 و2372"
+    },
+    {
+      "original_name": "IMG_0884.png",
+      "size_bytes": 690323,
+      "sha256": "6c476235993c15e89b25a3224ff4df91153e92093e136190a12cb758ab149fa4",
+      "git_blob_sha": "8cf3ab4fa83479be0df32d8929e64e89ab8e9541",
+      "path": "images/2026-12-25/6c476235993c15e89b25a3224ff4df91153e92093e136190a12cb758ab149fa4.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-first-two-births-2375-2372"
+      ],
+      "description": "من صور بكرَتي الصفر 2375 و2372"
+    },
+    {
+      "original_name": "IMG_0885.jpeg",
+      "size_bytes": 203522,
+      "sha256": "3bfd9c0ce9e434eef46cdcf124eecc4cdcc57db34dda98002f2d877131d82fbe",
+      "git_blob_sha": "0e1958a2a33d8bf9f346e0fc6815d13f477fa3ea",
+      "path": "images/2026-12-25/3bfd9c0ce9e434eef46cdcf124eecc4cdcc57db34dda98002f2d877131d82fbe.jpeg",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/jpeg",
+      "event_ids": [
+        "dec25-five-births-56-60"
+      ],
+      "description": "من تقارير الولادات الخمس الأخيرة"
+    },
+    {
+      "original_name": "IMG_0886.jpeg",
+      "size_bytes": 202483,
+      "sha256": "b1144dde308a532e606c5cfbd5e07ebf0cde87cf7fb35db34f1cee3eca1597c4",
+      "git_blob_sha": "1f22c3657c35e9a382bc79318211f80e3f3db35c",
+      "path": "images/2026-12-25/b1144dde308a532e606c5cfbd5e07ebf0cde87cf7fb35db34f1cee3eca1597c4.jpeg",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/jpeg",
+      "event_ids": [
+        "dec25-five-births-56-60"
+      ],
+      "description": "من تقارير الولادات الخمس الأخيرة"
+    },
+    {
+      "original_name": "IMG_0887.png",
+      "size_bytes": 889985,
+      "sha256": "dc116f305d00985cb706c768c6deefdea1e93e3bc776e8987bc8efdfcb73ee23",
+      "git_blob_sha": "2edbddb452f1fee4de810f92a30011bc500f097c",
+      "path": "images/2026-12-25/dc116f305d00985cb706c768c6deefdea1e93e3bc776e8987bc8efdfcb73ee23.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-five-births-56-60"
+      ],
+      "description": "من تقارير الولادات الخمس الأخيرة"
+    },
+    {
+      "original_name": "IMG_0888.png",
+      "size_bytes": 865386,
+      "sha256": "32222590b4c8daf2e5dea888a29a00ce3b722aa719b3a13ffeff94b99707b974",
+      "git_blob_sha": "f4509f48a7540018c1893ae52cc43f8b9156c2e3",
+      "path": "images/2026-12-25/32222590b4c8daf2e5dea888a29a00ce3b722aa719b3a13ffeff94b99707b974.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-five-births-56-60"
+      ],
+      "description": "من تقارير الولادات الخمس الأخيرة"
+    },
+    {
+      "original_name": "IMG_0889.png",
+      "size_bytes": 866955,
+      "sha256": "466e758f1775a4708bfc281e99f88461d6aca0fefc2510b61e4b5271e4f394be",
+      "git_blob_sha": "3ce66c970a38b6d4fd2fe0e4b6c0b5b6db447298",
+      "path": "images/2026-12-25/466e758f1775a4708bfc281e99f88461d6aca0fefc2510b61e4b5271e4f394be.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-five-births-56-60"
+      ],
+      "description": "من تقارير الولادات الخمس الأخيرة"
+    },
+    {
+      "original_name": "IMG_0890.png",
+      "size_bytes": 716263,
+      "sha256": "80f3c97361aadfff39d68439afab9ebdb6005b5ab2712edc44cb76c53806b6bf",
+      "git_blob_sha": "5accb960798f329fa668cf00df0826ef4ca8f1bb",
+      "path": "images/2026-12-25/80f3c97361aadfff39d68439afab9ebdb6005b5ab2712edc44cb76c53806b6bf.png",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "mime_type": "image/png",
+      "event_ids": [
+        "dec25-offers-0890",
+        "dec25-sale-2340-2000"
+      ],
+      "description": "أربعة عروض قبل تأكيد بيع بكرة الوضح 2340"
     }
   ],
   "pending": [
