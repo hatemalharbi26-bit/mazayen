@@ -2200,6 +2200,20 @@
       "size_bytes": 643623,
       "mime_type": "image/png",
       "description": "ثالث بكرة للأسطورة وبنت دوار 2390"
+    },
+    {
+      "sha256": "2a1742db257e41c2aaf99d567acaa03dea2cc0cbe3e4257f97cd1304df8cd4a7",
+      "path": "images/2026-12-25/2a1742db257e41c2aaf99d567acaa03dea2cc0cbe3e4257f97cd1304df8cd4a7.jpeg",
+      "git_blob_sha": "5e9578da2cd6eab52631a339600ade9c91b008bc",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-offer-0911"
+      ],
+      "original_name": "IMG_0911.jpeg",
+      "size_bytes": 239055,
+      "mime_type": "image/jpeg",
+      "description": "عرض بنت الفايزة الحمراء 2357 بسعر 10,000"
     }
   ],
   "pending": [
