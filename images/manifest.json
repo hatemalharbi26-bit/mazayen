@@ -2130,6 +2130,20 @@
       "size_bytes": 238114,
       "mime_type": "image/jpeg",
       "description": "مقارنة عروض إناث الحمر بعد ولادة بكرة 2396"
+    },
+    {
+      "sha256": "fc44565fea349240ebc8d00beac8e880309d98c6c3523754d505dd9576791640",
+      "path": "images/2026-12-25/fc44565fea349240ebc8d00beac8e880309d98c6c3523754d505dd9576791640.png",
+      "git_blob_sha": "9f05aa8cf9fe0ac207eb7aabd0aa1c526675ca4f",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-second-birth-2387"
+      ],
+      "original_name": "IMG_0906.png",
+      "size_bytes": 644310,
+      "mime_type": "image/png",
+      "description": "ثاني إنتاج الأسطورة وبنت دوار، بكرة حمر 2387 بتباعد 3"
     }
   ],
   "pending": [
