@@ -2158,6 +2158,20 @@
       "size_bytes": 595839,
       "mime_type": "image/png",
       "description": "عرض فحل حمر 2399 بتباعد 3 بسعر 220 ألف"
+    },
+    {
+      "sha256": "92492aa21003992e417bb265595a09d6a146e5a6593853a516c5cc959fab6222",
+      "path": "images/2026-12-25/92492aa21003992e417bb265595a09d6a146e5a6593853a516c5cc959fab6222.jpeg",
+      "git_blob_sha": "0b47eea341bae62ba3995bc66704319916fa4e31",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-comps-0908"
+      ],
+      "original_name": "IMG_0908.jpeg",
+      "size_bytes": 240043,
+      "mime_type": "image/jpeg",
+      "description": "عروض حمر 2387 و2371 و2417"
     }
   ],
   "pending": [
