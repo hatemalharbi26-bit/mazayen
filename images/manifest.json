@@ -2172,6 +2172,34 @@
       "size_bytes": 240043,
       "mime_type": "image/jpeg",
       "description": "عروض حمر 2387 و2371 و2417"
+    },
+    {
+      "sha256": "090fb5a792f2e7270898df0379a0b1f9538d9388f3f4221c495cebebccb69575",
+      "path": "images/2026-12-25/090fb5a792f2e7270898df0379a0b1f9538d9388f3f4221c495cebebccb69575.png",
+      "git_blob_sha": "bba5a7332d1c0a238def795bfb90b0b2cc3b1246",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-birth-0909"
+      ],
+      "original_name": "IMG_0909.png",
+      "size_bytes": 647479,
+      "mime_type": "image/png",
+      "description": "بكرة الأسطورة والفايزة 2357"
+    },
+    {
+      "sha256": "8ae5678852b2992b040759c1b17f75a459810839192ca23a84fde3e0e3e1ad51",
+      "path": "images/2026-12-25/8ae5678852b2992b040759c1b17f75a459810839192ca23a84fde3e0e3e1ad51.png",
+      "git_blob_sha": "14c9ee493b68711a981adb98424c38fd52b0ac04",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-birth-0910"
+      ],
+      "original_name": "IMG_0910.png",
+      "size_bytes": 643623,
+      "mime_type": "image/png",
+      "description": "ثالث بكرة للأسطورة وبنت دوار 2390"
     }
   ],
   "pending": [
