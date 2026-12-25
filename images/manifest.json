@@ -2046,6 +2046,20 @@
       "size_bytes": 234294,
       "mime_type": "image/jpeg",
       "description": "سوق الحمر ورصيد المنقية بعد بيعتين"
+    },
+    {
+      "sha256": "8c55e0b1d3083019f94563c629cac38bbf9f4a5ac183edc1c7ac8933038a1257",
+      "path": "images/2026-12-25/8c55e0b1d3083019f94563c629cac38bbf9f4a5ac183edc1c7ac8933038a1257.jpeg",
+      "git_blob_sha": "4d43265088da9e6a754e71d00ece1239db1e62e0",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-market-0899"
+      ],
+      "original_name": "IMG_0899.jpeg",
+      "size_bytes": 236520,
+      "mime_type": "image/jpeg",
+      "description": "عروض ذكور الحمر"
     }
   ],
   "pending": [
