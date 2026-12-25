@@ -2102,6 +2102,34 @@
       "size_bytes": 885199,
       "mime_type": "image/png",
       "description": "تقرير ولادة بكرة حمر 2396 من الأسطورة وبنت دوار"
+    },
+    {
+      "sha256": "0032d72936558d7e9953b07e3cb734008710b602b5a7b060a10c5eff81d7ca84",
+      "path": "images/2026-12-25/0032d72936558d7e9953b07e3cb734008710b602b5a7b060a10c5eff81d7ca84.jpeg",
+      "git_blob_sha": "92564230cbb9c8ec4aa8ed49c928674df1dc7eb6",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-market-0904-0905"
+      ],
+      "original_name": "IMG_0904.jpeg",
+      "size_bytes": 237489,
+      "mime_type": "image/jpeg",
+      "description": "مقارنة عروض إناث الحمر بعد ولادة بكرة 2396"
+    },
+    {
+      "sha256": "0dfdf9a98f08e98c516b4a7bfeaa5816f478a442b5b26623fcdb3cee376127da",
+      "path": "images/2026-12-25/0dfdf9a98f08e98c516b4a7bfeaa5816f478a442b5b26623fcdb3cee376127da.jpeg",
+      "git_blob_sha": "37882118d4ea38acdeab0460cfd94f2eacde6d1e",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-market-0904-0905"
+      ],
+      "original_name": "IMG_0905.jpeg",
+      "size_bytes": 238114,
+      "mime_type": "image/jpeg",
+      "description": "مقارنة عروض إناث الحمر بعد ولادة بكرة 2396"
     }
   ],
   "pending": [
