@@ -2032,6 +2032,20 @@
         "dec25-sale-2340-2000"
       ],
       "description": "أربعة عروض قبل تأكيد بيع بكرة الوضح 2340"
+    },
+    {
+      "sha256": "bbc66715ee69dcd12ace455d38bde9f9665436e9aee3916ee1c085815280ebc9",
+      "path": "images/2026-12-25/bbc66715ee69dcd12ace455d38bde9f9665436e9aee3916ee1c085815280ebc9.jpeg",
+      "git_blob_sha": "26277b6cf39f957286b3f8ecc3ea443ddde5472d",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-market-0898"
+      ],
+      "original_name": "IMG_0898.jpeg",
+      "size_bytes": 234294,
+      "mime_type": "image/jpeg",
+      "description": "سوق الحمر ورصيد المنقية بعد بيعتين"
     }
   ],
   "pending": [
