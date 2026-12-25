@@ -1723,6 +1723,174 @@
         "dec21-sati-0842"
       ],
       "description": "عرض صاطي ذكر وضح2393/4/1.20 عمر3 بسعر2550"
+    },
+    {
+      "sha256": "26499cd8c91ac9e70fa64cd54b416301a5ba60478191975d2f0bbe4e8238098c",
+      "git_blob_sha": "55a55b85f4bbb22fb67276e08b7171bd15c037bd",
+      "path": "images/2026-12-25/26499cd8c91ac9e70fa64cd54b416301a5ba60478191975d2f0bbe4e8238098c.jpeg",
+      "original_name": "IMG_0868.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 222458,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "6db951e3d00c7e1048793753a7ee7b11429568ee4e421dad71cc14c5815c31f0",
+      "git_blob_sha": "b281b9a6c00fd3f25cf4f8072f72b033f51efaa6",
+      "path": "images/2026-12-25/6db951e3d00c7e1048793753a7ee7b11429568ee4e421dad71cc14c5815c31f0.jpeg",
+      "original_name": "IMG_0869.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 225222,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "3c08bc55dc4ddbd0f689bf92045a773ac50aaeb3d5577ec001dc8734bdc51a70",
+      "git_blob_sha": "5158750e9c2472b84a2023b26304a42d3d60bf7a",
+      "path": "images/2026-12-25/3c08bc55dc4ddbd0f689bf92045a773ac50aaeb3d5577ec001dc8734bdc51a70.jpeg",
+      "original_name": "IMG_0870.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 231000,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "98461c0b0425a6af112cd9be16f322403804511d10f7b790e6e3322ae334e8d1",
+      "git_blob_sha": "ae7aea26b3507d37e7e9426ed5128b4f67b5ddfa",
+      "path": "images/2026-12-25/98461c0b0425a6af112cd9be16f322403804511d10f7b790e6e3322ae334e8d1.jpeg",
+      "original_name": "IMG_0871.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 228818,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "0f7f392a187f9bba72d21fe317cad115ea09ebb17af7ae6956d8e4f792df25bb",
+      "git_blob_sha": "c1655f40b7e13992f473c0b6d4843a3c8a820892",
+      "path": "images/2026-12-25/0f7f392a187f9bba72d21fe317cad115ea09ebb17af7ae6956d8e4f792df25bb.jpeg",
+      "original_name": "IMG_0872.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 226371,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "1c1524bfdc5d9751d9bcdad394fe3aba9e4e43f86d0865b5b62fe8b92649337c",
+      "git_blob_sha": "0551c32db7eb66454cc9290a193fb1df9a0a461e",
+      "path": "images/2026-12-25/1c1524bfdc5d9751d9bcdad394fe3aba9e4e43f86d0865b5b62fe8b92649337c.jpeg",
+      "original_name": "IMG_0873.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 204133,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "05f24301d25839bbe6c94408dd52748854c006fd47130bb41a6cc3998caf9cab",
+      "git_blob_sha": "f02fac94997a91178b768a0a0381d3abd02d1497",
+      "path": "images/2026-12-25/05f24301d25839bbe6c94408dd52748854c006fd47130bb41a6cc3998caf9cab.jpeg",
+      "original_name": "IMG_0874.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 206570,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "4c4368416364e4c226a950e24ac226da2c399dedd6a07586116086bac85f4d65",
+      "git_blob_sha": "bc79a8520191fe13797d3135a750cefac3cdfb7e",
+      "path": "images/2026-12-25/4c4368416364e4c226a950e24ac226da2c399dedd6a07586116086bac85f4d65.jpeg",
+      "original_name": "IMG_0875.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 204900,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "12a43e1d96458e5a954c64657390480c605e8b8341161dfdf3a40e466236e9cb",
+      "git_blob_sha": "9356d2fb9b9d2706c5235087b9c0f67408408517",
+      "path": "images/2026-12-25/12a43e1d96458e5a954c64657390480c605e8b8341161dfdf3a40e466236e9cb.jpeg",
+      "original_name": "IMG_0876.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 211151,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "9bcf79a6e3f6811fb118cbd8e76415429f070396643fe005758ca4fddc3fefca",
+      "git_blob_sha": "9ee7b5fbae44010f0c9792e5ce64bd201568dd30",
+      "path": "images/2026-12-25/9bcf79a6e3f6811fb118cbd8e76415429f070396643fe005758ca4fddc3fefca.jpeg",
+      "original_name": "IMG_0877.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 203329,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "2fac0cdd308ea1d2090c369b4b04e1d5e48bd069763f96b94a6678a27d1725c0",
+      "git_blob_sha": "1552081af224ab148c6bc99da974068b4c35e1e5",
+      "path": "images/2026-12-25/2fac0cdd308ea1d2090c369b4b04e1d5e48bd069763f96b94a6678a27d1725c0.jpeg",
+      "original_name": "IMG_0878.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 199490,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
+    },
+    {
+      "sha256": "ace967d577aca28b2ea4853bf4e7cc0dbd5a77e72deb06e5126dc34bcb7838e3",
+      "git_blob_sha": "9933325ce254e0f3a9fcbc335e954aef45a39433",
+      "path": "images/2026-12-25/ace967d577aca28b2ea4853bf4e7cc0dbd5a77e72deb06e5126dc34bcb7838e3.jpeg",
+      "original_name": "IMG_0879.jpeg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 202051,
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-herd-audit-0868-0879"
+      ],
+      "description": "لقطة من جرد المنقية قبل التلقيحين"
     }
   ],
   "pending": [
