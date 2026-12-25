@@ -2088,6 +2088,20 @@
       "size_bytes": 144594,
       "mime_type": "image/png",
       "description": "نسب بنت دوار"
+    },
+    {
+      "sha256": "5690e69dba2edeca7f7edce58fd03e6d151d7ebe66def8ffa4ec5e0406a2e18e",
+      "path": "images/2026-12-25/5690e69dba2edeca7f7edce58fd03e6d151d7ebe66def8ffa4ec5e0406a2e18e.png",
+      "git_blob_sha": "2663b6882c2f3a9f5bbe63075a2e9d4f997d87ae",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-birth-2396"
+      ],
+      "original_name": "IMG_0903.png",
+      "size_bytes": 885199,
+      "mime_type": "image/png",
+      "description": "تقرير ولادة بكرة حمر 2396 من الأسطورة وبنت دوار"
     }
   ],
   "pending": [
