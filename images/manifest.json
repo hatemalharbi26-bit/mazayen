@@ -2060,6 +2060,34 @@
       "size_bytes": 236520,
       "mime_type": "image/jpeg",
       "description": "عروض ذكور الحمر"
+    },
+    {
+      "sha256": "afc5afae3bdfaddd761905b64cfa34726a91e9acf30cb97ea93d13062d5d93ab",
+      "path": "images/2026-12-25/afc5afae3bdfaddd761905b64cfa34726a91e9acf30cb97ea93d13062d5d93ab.png",
+      "git_blob_sha": "424ce3649acdfe81ab4e2ffa32bf5697bab8715d",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-pedigrees-0900-0902"
+      ],
+      "original_name": "IMG_0900.png",
+      "size_bytes": 141583,
+      "mime_type": "image/png",
+      "description": "نسب ذكر الحمر بدون اسم"
+    },
+    {
+      "sha256": "0cbb0f315f29f0079689e900b3c27358c528ba484e508e4ce1add67a7c62d36c",
+      "path": "images/2026-12-25/0cbb0f315f29f0079689e900b3c27358c528ba484e508e4ce1add67a7c62d36c.png",
+      "git_blob_sha": "4589a936f24e9961dcf86b65df480abe900a48f7",
+      "date": "2026-12-25",
+      "date_basis": "تاريخ الاستلام بتوقيت الرياض",
+      "event_ids": [
+        "dec25-red-pedigrees-0900-0902"
+      ],
+      "original_name": "IMG_0902.png",
+      "size_bytes": 144594,
+      "mime_type": "image/png",
+      "description": "نسب بنت دوار"
     }
   ],
   "pending": [
