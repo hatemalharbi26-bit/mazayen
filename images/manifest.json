@@ -2240,6 +2240,19 @@
         "dec26-red-2410"
       ],
       "description": "أبو النوادر × بنت دوار 2410"
+    },
+    {
+      "sha256": "2bb9b18b3d7d845c99a4e2fa51a7748a7944eece94536adda25c5c56bfbd8435",
+      "git_blob_sha": "3ba1f60c438eebc87037c7b520f7c7a63f7a2cce",
+      "path": "images/2026-12-26/2bb9b18b3d7d845c99a4e2fa51a7748a7944eece94536adda25c5c56bfbd8435.png",
+      "original_name": "IMG_0956.png",
+      "mime_type": "image/png",
+      "date": "2026-12-26",
+      "date_basis": "received_riyadh",
+      "event_ids": [
+        "dec26-offers-1630"
+      ],
+      "description": "خمسة عروض بينها ذكرا الحمر 2410 و2408"
     }
   ],
   "pending": [
